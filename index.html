@@ -68,7 +68,7 @@
     <script>
         async function showGlobalAbout() {
             try {
-                const res = await fetch('Fun/about.md');
+                const res = await fetch('about.md');
                 const mdText = await res.text();
                 
                 let modal = document.createElement('div');

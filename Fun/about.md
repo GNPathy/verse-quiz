@@ -4,9 +4,9 @@
 FunVerse was uniquely curated to provide a safe, fully-offline learning ecosystem for younger audiences, focusing entirely on **Vehicles, Sports, and Animals**. Built alongside GeoVerse and TimeVerse, it ensures kids have access to high-quality trivia without exposure to random, crowd-sourced internet databases.
 
 ### Safety & Privacy First
-Just like GeoVerse, **FunVerse is strictly private by design.** The application runs 100% locally in your web browser. No names, initials, or high scores are ever exfiltrated or sent to a cloud database. 
+As a parent/guardian, protecting young learners' identity / data is our top priority. **FunVerse Explorer is strictly private by design.** The application runs 100% locally in your web browser's temporary memory. No names, initials, or high scores are ever exfiltrated or sent to a cloud database.
 
-Furthermore, our Hint learning panels are carefully sandboxed to interact with [Kiddle.co](https://kiddle.co)—a curated visual search engine heavily filtered for kid-safe exploration.
+Furthermore, our Post-Answer learning panels are carefully sandboxed to interact with [Kiddle.co](https://kiddle.co)—a curated visual search engine heavily filtered for kid-safe exploration.
 
 ### How to Play
 * **Global Trivia:** Get a randomized mix of fun questions drawn directly from the deeply vetted offline database, bypassing public risk!

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verse Quiz Explorer Suite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            margin: 0; padding: 2rem; font-family: 'Space Grotesk', sans-serif; 
+            background-color: #0f172a; color: white; display: flex; flex-direction: column; 
+            align-items: center; justify-content: center; min-height: 100vh; text-align: center; 
+        }
+        h1 { font-size: 3rem; margin-bottom: 0.5rem; }
+        p { font-size: 1.2rem; color: #94a3b8; margin-bottom: 3rem; }
+        .grid { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 1.5rem; width: 100%; max-width: 900px; 
+        }
+        .card { 
+            background: #1e293b; padding: 2.5rem 1.5rem; border-radius: 16px; 
+            text-decoration: none; color: white; border: 2px solid #334155; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); display: flex; 
+            flex-direction: column; align-items: center; gap: 1rem; 
+        }
+        .emoji { font-size: 4rem; transition: transform 0.3s; }
+        .title { font-size: 1.5rem; font-weight: 700; margin: 0; }
+        .desc { font-size: 0.95rem; color: #cbd5e1; margin: 0; line-height: 1.4; }
+        
+        .card:hover { transform: translateY(-8px); }
+        .card:hover .emoji { transform: scale(1.15) rotate(5deg); }
+        
+        .card.fun:hover { border-color: #f43f5e; box-shadow: 0 20px 40px -10px rgba(244, 63, 94, 0.3); }
+        .card.geo:hover { border-color: #10b981; box-shadow: 0 20px 40px -10px rgba(16, 185, 129, 0.3); }
+        .card.his:hover { border-color: #f59e0b; box-shadow: 0 20px 40px -10px rgba(245, 158, 11, 0.3); }
+    </style>
+</head>
+<body>
+    <h1>Welcome to the Verse</h1>
+    <p>Select a universe to start exploring!</p>
+    
+    <div class="grid">
+        <a href="Fun/" class="card fun">
+            <span class="emoji">🥳</span>
+            <h2 class="title">FunVerse</h2>
+            <p class="desc">Explore Vehicles, Sports, and Animals!</p>
+        </a>
+        <a href="Geography/" class="card geo">
+            <span class="emoji">🌍</span>
+            <h2 class="title">GeoVerse</h2>
+            <p class="desc">Master the countries and continents of Earth.</p>
+        </a>
+        <a href="History/" class="card his">
+            <span class="emoji">⏳</span>
+            <h2 class="title">TimeVerse</h2>
+            <p class="desc">Uncover the deep mysteries of human history.</p>
+        </a>
+    </div>
+</body>
+</html>

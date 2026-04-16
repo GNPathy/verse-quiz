@@ -1,0 +1,113 @@
+{
+  "Vehicles": {
+    "Cars": [
+      { "difficulty": "novice", "q": "What do we call cars that run entirely on electricity?", "a": "Electric Vehicles (EVs)", "c": ["Electric Vehicles (EVs)", "Steam Cars", "Diesel Cars", "Gas Guzzlers"] },
+      { "difficulty": "novice", "q": "Which pedal makes a car stop moving?", "a": "Brake", "c": ["Brake", "Gas", "Clutch", "Accelerator"] },
+      { "difficulty": "intermediate", "q": "What safety device inflates inside a car to protect passengers during a crash?", "a": "Airbag", "c": ["Airbag", "Seatbelt", "Parachute", "Bumper"] },
+      { "difficulty": "intermediate", "q": "What kind of car has a roof that can be folded down or removed?", "a": "Convertible", "c": ["Convertible", "Sedan", "Hatchback", "Minivan"] },
+      { "difficulty": "expert", "q": "Which part of the car produces the spark that ignites the fuel?", "a": "Spark Plug", "c": ["Spark Plug", "Piston", "Radiator", "Alternator"] }
+    ],
+    "Trucks": [
+      { "difficulty": "novice", "q": "What type of massive truck collects garbage from our neighborhoods?", "a": "Garbage Truck", "c": ["Garbage Truck", "Dump Truck", "Tow Truck", "Fire Truck"] },
+      { "difficulty": "novice", "q": "Which red truck rushes to put out dangerous flames?", "a": "Fire Engine", "c": ["Fire Engine", "Tow Truck", "Ambulance", "Mixer Truck"] },
+      { "difficulty": "intermediate", "q": "What giant yellow construction vehicle pushes huge amounts of dirt and rubble with a heavy metal blade?", "a": "Bulldozer", "c": ["Bulldozer", "Excavator", "Forklift", "Crane"] },
+      { "difficulty": "intermediate", "q": "What truck revolves constantly so the cement inside doesn't hard or dry out?", "a": "Concrete Mixer", "c": ["Concrete Mixer", "Dump Truck", "Tanker", "Tractor"] },
+      { "difficulty": "expert", "q": "What kind of truck specifically hauls liquid cargo like milk, water, or oil?", "a": "Tanker Truck", "c": ["Tanker Truck", "Flatbed", "Box Truck", "Refrigerated Truck"] }
+    ],
+    "Trains": [
+      { "difficulty": "novice", "q": "What kind of train runs underground beneath big cities?", "a": "Subway", "c": ["Subway", "Steam Train", "Monorail", "Freight Train"] },
+      { "difficulty": "novice", "q": "What was the very first type of train engine powered by boiling water?", "a": "Steam Engine", "c": ["Steam Engine", "Diesel Engine", "Electric Engine", "Bullet Train"] },
+      { "difficulty": "intermediate", "q": "What is the name of the super fast trains in Japan that are shaped like a bullet?", "a": "Shinkansen (Bullet Train)", "c": ["Shinkansen (Bullet Train)", "Maglev", "Eurostar", "TGV"] },
+      { "difficulty": "intermediate", "q": "What train uses powerful magnets to float above the tracks without ever touching them?", "a": "Maglev", "c": ["Maglev", "Monorail", "Hyperloop", "Tram"] },
+      { "difficulty": "expert", "q": "What is the very back car on an old-fashioned freight train called?", "a": "Caboose", "c": ["Caboose", "Engine", "Dining Car", "Sleeper"] }
+    ],
+    "Aviation": [
+      { "difficulty": "novice", "q": "What type of aircraft uses a large spinning rotor on top to fly straight up?", "a": "Helicopter", "c": ["Helicopter", "Airplane", "Glider", "Blimp"] },
+      { "difficulty": "novice", "q": "What giant floating balloons carry people through the air using hot air?", "a": "Hot Air Balloon", "c": ["Hot Air Balloon", "Zeppelin", "Parachute", "Drone"] },
+      { "difficulty": "intermediate", "q": "What part of an airplane safely opens behind the engines to slow it down when landing?", "a": "Reverse Thrusters", "c": ["Reverse Thrusters", "Ailerons", "Rudder", "Flaps"] },
+      { "difficulty": "intermediate", "q": "What do you call an airplane that is designed to take off and land on water?", "a": "Seaplane", "c": ["Seaplane", "Jet", "Cargo Plane", "Glider"] },
+      { "difficulty": "expert", "q": "Which famous brothers invented the first successful airplane?", "a": "Wright Brothers", "c": ["Wright Brothers", "Montgolfier Brothers", "Ford Brothers", "Mario Brothers"] }
+    ],
+    "Boats": [
+      { "difficulty": "novice", "q": "What kind of boat uses wind and large sheets of canvas to move?", "a": "Sailboat", "c": ["Sailboat", "Motorboat", "Submarine", "Canoe"] },
+      { "difficulty": "novice", "q": "What kind of vessel can dive and travel completely underwater?", "a": "Submarine", "c": ["Submarine", "Ferry", "Barge", "Yacht"] },
+      { "difficulty": "intermediate", "q": "What type of large boat moves cars and people across a straight channel of water?", "a": "Ferry", "c": ["Ferry", "Cruiser", "Cargo Ship", "Hovercraft"] },
+      { "difficulty": "intermediate", "q": "What vehicle uses large fans to glide on a cushion of air over both water and land?", "a": "Hovercraft", "c": ["Hovercraft", "Hydrofoil", "Catamaran", "Jet Ski"] },
+      { "difficulty": "expert", "q": "What is the heavy iron object dropped into the water to keep a boat from drifting away?", "a": "Anchor", "c": ["Anchor", "Rudder", "Keel", "Propeller"] }
+    ]
+  },
+  "Sports": {
+    "Soccer": [
+      { "difficulty": "novice", "q": "How many players from one team are allowed on a soccer field during a match?", "a": "11", "c": ["11", "9", "12", "10"] },
+      { "difficulty": "novice", "q": "What part of the body is illegal for everyone (except the goalie) to use in soccer?", "a": "Hands and Arms", "c": ["Hands and Arms", "Head", "Knees", "Chest"] },
+      { "difficulty": "intermediate", "q": "If a player receives a Red Card, what happens to them?", "a": "Ejected from the game", "c": ["Ejected from the game", "Gets a penalty kick", "Must sit for 5 minutes", "Warning only"] },
+      { "difficulty": "intermediate", "q": "Every four years, the biggest soccer tournament in the world takes place. What is it called?", "a": "World Cup", "c": ["World Cup", "Champions League", "Super Bowl", "Premier League"] },
+      { "difficulty": "expert", "q": "What is it called when a player scores three goals in a single game?", "a": "Hat-Trick", "c": ["Hat-Trick", "Homerun", "Grand Slam", "Triple Crown"] }
+    ],
+    "Cricket": [
+      { "difficulty": "novice", "q": "What flat piece of equipment does the batter use to hit the ball in cricket?", "a": "A Cricket Bat", "c": ["A Cricket Bat", "A Tennis Racket", "A Hockey Stick", "A Club"] },
+      { "difficulty": "novice", "q": "Who throws the ball to the batter in cricket?", "a": "The Bowler", "c": ["The Bowler", "The Pitcher", "The Server", "The Thrower"] },
+      { "difficulty": "intermediate", "q": "What are the three wooden stumps and two bails behind the batter called?", "a": "The Wicket", "c": ["The Wicket", "The Goal", "The Base", "The Target"] },
+      { "difficulty": "intermediate", "q": "How many runs does a team earn if the ball is hit over the boundary line without touching the ground?", "a": "Six", "c": ["Six", "Four", "Two", "Ten"] },
+      { "difficulty": "expert", "q": "In a standard Test Match, how many days can the game last?", "a": "Up to 5 Days", "c": ["Up to 5 Days", "1 Day", "3 Days", "10 Hours"] }
+    ],
+    "NFL": [
+      { "difficulty": "novice", "q": "How many points is a touchdown worth in American football?", "a": "6 Points", "c": ["6 Points", "7 Points", "3 Points", "1 Point"] },
+      { "difficulty": "novice", "q": "What position usually throws the football to receivers?", "a": "Quarterback", "c": ["Quarterback", "Running Back", "Center", "Kicker"] },
+      { "difficulty": "intermediate", "q": "How many 'downs' (chances) does a team have to get 10 yards?", "a": "Four", "c": ["Four", "Three", "Five", "Two"] },
+      { "difficulty": "intermediate", "q": "What is the biggest championship game in NFL football called?", "a": "The Super Bowl", "c": ["The Super Bowl", "The World Cup", "The Finals", "The World Series"] },
+      { "difficulty": "expert", "q": "If an offensive player drops the ball before the play is over, what is it called?", "a": "A Fumble", "c": ["A Fumble", "An Interception", "A Sack", "A Penalty"] }
+    ],
+    "Martial Arts": [
+      { "difficulty": "novice", "q": "What is the typical color of the beginner’s belt in most martial arts like Judo or Karate?", "a": "White", "c": ["White", "Black", "Yellow", "Blue"] },
+      { "difficulty": "novice", "q": "Where do Jiu-jitsu athletes commonly grapple and fight?", "a": "On the ground (Mat)", "c": ["On the ground (Mat)", "In a Boxing Ring", "On a Balance Beam", "In water"] },
+      { "difficulty": "intermediate", "q": "What heavily involves grappling, pins, and submission holds rather than striking?", "a": "Brazilian Jiu-Jitsu", "c": ["Brazilian Jiu-Jitsu", "Taekwondo", "Karate", "Muay Thai"] },
+      { "difficulty": "intermediate", "q": "What does a fighter 'tap out' to show?", "a": "They surrender/submit", "c": ["They surrender/submit", "They want a water break", "They scored a point", "They won the match"] },
+      { "difficulty": "expert", "q": "Which Japanese martial art translates to 'The Gentle Way' and involves throwing your opponent?", "a": "Judo", "c": ["Judo", "Kendo", "Sumo", "Aikido"] }
+    ],
+    "Olympics": [
+      { "difficulty": "novice", "q": "What metal is the first-place medal made of?", "a": "Gold", "c": ["Gold", "Silver", "Bronze", "Platinum"] },
+      { "difficulty": "novice", "q": "How often are the Summer Olympic games usually held?", "a": "Every 4 Years", "c": ["Every 4 Years", "Every Year", "Every 2 Years", "Every 10 Years"] },
+      { "difficulty": "intermediate", "q": "What ancient country did the original Olympic games start in?", "a": "Greece", "c": ["Greece", "Italy", "China", "Egypt"] },
+      { "difficulty": "intermediate", "q": "How many interlocking rings make up the official Olympic symbol?", "a": "Five", "c": ["Five", "Three", "Four", "Six"] },
+      { "difficulty": "expert", "q": "Which track & field event requires athletes to jump over barriers while running?", "a": "Hurdles", "c": ["Hurdles", "Long Jump", "Pole Vault", "Marathon"] }
+    ]
+  },
+  "Animals": {
+    "Mammals": [
+      { "difficulty": "novice", "q": "What giant animal is known for having a long trunk and big ears?", "a": "Elephant", "c": ["Elephant", "Giraffe", "Hippopotamus", "Rhinoceros"] },
+      { "difficulty": "novice", "q": "What black-and-white animal loves eating bamboo in China?", "a": "Giant Panda", "c": ["Giant Panda", "Zebra", "Penguin", "Lemur"] },
+      { "difficulty": "intermediate", "q": "What is the fastest land mammal on Earth?", "a": "Cheetah", "c": ["Cheetah", "Lion", "Leopard", "Gazelle"] },
+      { "difficulty": "intermediate", "q": "What incredibly tall mammal has a purple tongue and long neck to eat leaves?", "a": "Giraffe", "c": ["Giraffe", "Camel", "Ostrich", "Kangaroo"] },
+      { "difficulty": "expert", "q": "Which mammal is the only one in the entire world capable of true flight?", "a": "Bat", "c": ["Bat", "Flying Squirrel", "Sugar Glider", "Lemur"] }
+    ],
+    "Birds": [
+      { "difficulty": "novice", "q": "What bird is famous for living in cold places, wearing a 'tuxedo', and sliding on ice?", "a": "Penguin", "c": ["Penguin", "Puffin", "Seagull", "Pelican"] },
+      { "difficulty": "novice", "q": "What small colorful bird can hover in mid-air and fly backwards?", "a": "Hummingbird", "c": ["Hummingbird", "Parrot", "Woodpecker", "Sparrow"] },
+      { "difficulty": "intermediate", "q": "What is the largest living bird on Earth (which also can't fly)?", "a": "Ostrich", "c": ["Ostrich", "Emu", "Condor", "Albatross"] },
+      { "difficulty": "intermediate", "q": "What nocturnal bird is famous for its large unmoving eyes and 'hoot' sound?", "a": "Owl", "c": ["Owl", "Eagle", "Hawk", "Crow"] },
+      { "difficulty": "expert", "q": "What majestic pink bird stands on one leg and gets its color from the shrimp it eats?", "a": "Flamingo", "c": ["Flamingo", "Pelican", "Swan", "Heron"] }
+    ],
+    "Reptiles": [
+      { "difficulty": "novice", "q": "What long reptile slithers on the ground and has no arms or legs?", "a": "Snake", "c": ["Snake", "Lizard", "Alligator", "Turtle"] },
+      { "difficulty": "novice", "q": "What reptile carries its home on its back and moves very slowly?", "a": "Turtle (or Tortoise)", "c": ["Turtle (or Tortoise)", "Snail", "Armadillo", "Crab"] },
+      { "difficulty": "intermediate", "q": "Which reptile can famously change its skin color to camouflage?", "a": "Chameleon", "c": ["Chameleon", "Iguana", "Gecko", "Komodo Dragon"] },
+      { "difficulty": "intermediate", "q": "What apex predator reptile lurks in swamps and rivers with a long snout?", "a": "Crocodile", "c": ["Crocodile", "Monitor Lizard", "Anaconda", "Snapping Turtle"] },
+      { "difficulty": "expert", "q": "What is the largest living species of lizard in the world?", "a": "Komodo Dragon", "c": ["Komodo Dragon", "Iguana", "Bearded Dragon", "Gila Monster"] }
+    ],
+    "Ocean Life": [
+      { "difficulty": "novice", "q": "What smart, playful marine mammal is famous for jumping out of the water alongside boats?", "a": "Dolphin", "c": ["Dolphin", "Shark", "Whale", "Seal"] },
+      { "difficulty": "novice", "q": "What massive sea creature is actually the largest animal to ever live on Earth?", "a": "Blue Whale", "c": ["Blue Whale", "Great White Shark", "Giant Squid", "Orca"] },
+      { "difficulty": "intermediate", "q": "What ocean animal has eight arms and can squirt black ink?", "a": "Octopus", "c": ["Octopus", "Jellyfish", "Squid", "Starfish"] },
+      { "difficulty": "intermediate", "q": "What sea creature floats in the water with stinging tentacles and no brain?", "a": "Jellyfish", "c": ["Jellyfish", "Anemone", "Sea Urchin", "Stingray"] },
+      { "difficulty": "expert", "q": "Which fish is famous for the 'finding' movie and lives comfortably inside stinging sea anemones?", "a": "Clownfish", "c": ["Clownfish", "Blue Tang", "Pufferfish", "Angelfish"] }
+    ],
+    "Bugs": [
+      { "difficulty": "novice", "q": "What insect is famous for making honey in hives?", "a": "Honeybee", "c": ["Honeybee", "Wasp", "Ant", "Fly"] },
+      { "difficulty": "novice", "q": "What beautiful insect has large, colorful wings and starts its life as a caterpillar?", "a": "Butterfly", "c": ["Butterfly", "Moth", "Ladybug", "Dragonfly"] },
+      { "difficulty": "intermediate", "q": "What insect spins intricate webs to catch its food?", "a": "Spider", "c": ["Spider", "Beetle", "Centipede", "Praying Mantis"] },
+      { "difficulty": "intermediate", "q": "What tiny red beetle with black spots is widely considered good luck for gardens?", "a": "Ladybug", "c": ["Ladybug", "Stink Bug", "Firefly", "Cicada"] },
+      { "difficulty": "expert", "q": "What remarkable insect produces a glowing light from its abdomen on summer nights?", "a": "Firefly (Lightning Bug)", "c": ["Firefly (Lightning Bug)", "Glowworm", "Cricket", "Moth"] }
+    ]
+  }
+}

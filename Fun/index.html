@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunVerse Explorer</title>
+    <!-- Styles will be pulled from the shared directory -->
+    <link rel="stylesheet" href="../shared/verse-styles.css?v=2">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="app-root"></div>
+
+    <script>
+    // ── CONFIGURATION FOR FUN ──
+    const VERSE_CONFIG = {
+        name: "Fun",
+        emoji: "🥳",
+        byline: "Test your skills on Vehicles, Sports, and Animals!",
+        opentdbCategory: [21, 28, 27], // OpenTDB Categories -> 21: Sports, 28: Vehicles, 27: Animals
+        feedbackEmail: "gaunt.apps@gmail.com",
+
+        // Area 2: Visual Challenge DB
+        visualDB: [
+            { cat: "sport_equip", a: "Soccer ball", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Basketball", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Baseball bat", q: "What sports equipment is this?" },
+            { cat: "sport_equip", a: "Tennis racket", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Golf club", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Hockey stick", q: "What sports equipment is this?" },
+            { cat: "sport_equip", a: "Ice skates", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Snowboard", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Skis", q: "What sports equipment is this?" },
+            { cat: "sport_equip", a: "Surfboard", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Boxing glove", q: "What sports equipment is this?" }, { cat: "sport_equip", a: "Volleyball", q: "What sports equipment is this?" },
+            
+            { cat: "animal_wild", a: "Lion", q: "Identify this animal:" }, { cat: "animal_wild", a: "Tiger", q: "Identify this animal:" }, { cat: "animal_wild", a: "Elephant", q: "Identify this animal:" }, 
+            { cat: "animal_wild", a: "Giraffe", q: "Identify this animal:" }, { cat: "animal_wild", a: "Cheetah", q: "Identify this animal:" }, { cat: "animal_wild", a: "Kangaroo", q: "Identify this animal:" },
+            { cat: "animal_wild", a: "Gorilla", q: "Identify this animal:" }, { cat: "animal_wild", a: "Rhinoceros", q: "Identify this animal:" }, { cat: "animal_wild", a: "Hippopotamus", q: "Identify this animal:" },
+            { cat: "animal_wild", a: "Zebra", q: "Identify this animal:" }, { cat: "animal_wild", a: "Koala", q: "Identify this animal:" }, { cat: "animal_wild", a: "Giant panda", q: "Identify this animal:" },
+            { cat: "animal_wild", a: "Polar bear", q: "Identify this animal:" }, { cat: "animal_wild", a: "Wolf", q: "Identify this animal:" }, { cat: "animal_wild", a: "Moose", q: "Identify this animal:" },
+
+            { cat: "animal_sea", a: "Blue whale", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Dolphin", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Sea turtle", q: "Identify this sea creature:" },
+            { cat: "animal_sea", a: "Octopus", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Jellyfish", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Great white shark", q: "Identify this sea creature:" },
+            { cat: "animal_sea", a: "Seahorse", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Orca", q: "Identify this sea creature:" }, { cat: "animal_sea", a: "Manta ray", q: "Identify this sea creature:" },
+            
+            { cat: "animal_bird", a: "Penguin", q: "Identify this bird:" }, { cat: "animal_bird", a: "Ostrich", q: "Identify this bird:" }, { cat: "animal_bird", a: "Flamingo", q: "Identify this bird:" },
+            { cat: "animal_bird", a: "Bald eagle", q: "Identify this bird:" }, { cat: "animal_bird", a: "Owl", q: "Identify this bird:" }, { cat: "animal_bird", a: "Peacock", q: "Identify this bird:" },
+
+            { cat: "vehicle_air_pro", a: "Boeing 747", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Boeing 777", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Airbus A380", q: "Identify this specific aircraft:" },
+            { cat: "vehicle_air_pro", a: "Lockheed SR-71 Blackbird", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Concorde", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Cessna 172", q: "Identify this specific aircraft:" },
+            { cat: "vehicle_air_pro", a: "F-22 Raptor", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Lockheed C-130 Hercules", q: "Identify this specific aircraft:" }, { cat: "vehicle_air_pro", a: "Boeing B-52 Stratofortress", q: "Identify this specific aircraft:" },
+            
+            { cat: "vehicle_road", a: "Bulldozer", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Fire engine", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Garbage truck", q: "What vehicle is this?" },
+            { cat: "vehicle_road", a: "Motorcycle", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Ambulance", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Tractor", q: "What vehicle is this?" },
+            { cat: "vehicle_road", a: "Excavator", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Police car", q: "What vehicle is this?" }, { cat: "vehicle_road", a: "Taxi", q: "What vehicle is this?" },
+            
+            { cat: "vehicle_water", a: "Submarine", q: "What watercraft is this?" }, { cat: "vehicle_water", a: "Yacht", q: "What watercraft is this?" }, { cat: "vehicle_water", a: "Canoe", q: "What watercraft is this?" },
+            { cat: "vehicle_water", a: "Kayak", q: "What watercraft is this?" }, { cat: "vehicle_water", a: "Hovercraft", q: "What watercraft is this?" }, { cat: "vehicle_water", a: "Galleon", q: "What watercraft is this?" }
+        ],
+
+        // Area 3: Category grid labels (Offline Database)
+        regions: {
+            "Vehicles": ["Cars", "Trucks", "Trains", "Aviation", "Boats"],
+            "Sports":   ["Soccer", "Cricket", "NFL", "Martial Arts", "Olympics"],
+            "Animals":  ["Mammals", "Birds", "Reptiles", "Ocean Life", "Bugs"]
+        },
+
+        // Search context suffix for Kiddle fact-checks
+        searchSuffix: "fun facts for kids",
+    };
+    </script>
+
+    <script src="../shared/verse-engine.js?v=2"></script>
+    <script src="../shared/verse-footer.js?v=2"></script>
+</body>
+</html>

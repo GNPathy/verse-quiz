@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunVerse Explorer</title>
+    <!-- Styles will be pulled from the shared directory -->
+    <link rel="stylesheet" href="../shared/verse-styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="app-root"></div>
+
+    <script>
+    // ── CONFIGURATION FOR FUN-VERSE ──
+    const VERSE_CONFIG = {
+        name: "FunVerse Explorer",
+        emoji: "🥳",
+        byline: "Test your skills on Vehicles, Sports, and Animals!",
+        storageKey: "funVerseHighScores",
+        opentdbCategory: 9, // API Category 9: General Knowledge
+        feedbackEmail: "gaunt.apps@gmail.com",
+
+        // Area 2: Visual Challenge DB
+        visualDB: [
+            { a: "Soccer", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Soccer_ball.svg/500px-Soccer_ball.svg.png", opt: ["Soccer", "Volleyball", "Basketball", "Tennis"] },
+            { a: "Lion", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/500px-Lion_waiting_in_Namibia.jpg", opt: ["Lion", "Tiger", "Cheetah", "Leopard"] },
+            { a: "Airplane", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Boeing_747-8I_%28N747EX%29_in_flight.jpg/500px-Boeing_747-8I_%28N747EX%29_in_flight.jpg", opt: ["Airplane", "Helicopter", "Train", "Bus"] }
+        ],
+
+        // Area 3: Category grid labels (Offline Database)
+        regions: {
+            "Vehicles": ["Cars", "Trains", "Planes", "Boats"],
+            "Sports":   ["Soccer", "Cricket", "NFL", "Jiu-jitsu"],
+            "Animals":  ["Mammals", "Birds", "Reptiles", "Ocean Life"]
+        },
+
+        // Search context suffix for Kiddle fact-checks
+        searchSuffix: "fun facts for kids",
+    };
+    </script>
+
+    <script src="../shared/verse-engine.js"></script>
+    <script src="../shared/verse-footer.js"></script>
+</body>
+</html>

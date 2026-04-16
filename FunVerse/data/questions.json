@@ -1,0 +1,20 @@
+{
+  "Vehicles": {
+    "Cars": [],
+    "Trains": [],
+    "Planes": [],
+    "Boats": []
+  },
+  "Sports": {
+    "Soccer": [],
+    "Cricket": [],
+    "NFL": [],
+    "Jiu-jitsu": []
+  },
+  "Animals": {
+    "Mammals": [],
+    "Birds": [],
+    "Reptiles": [],
+    "Ocean Life": []
+  }
+}

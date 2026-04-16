@@ -1,0 +1,7110 @@
+{
+  "World": {
+    "Capitals": [
+      {
+        "q": "What is the capital of Guinea?",
+        "a": "Conakry",
+        "c": [
+          "Conakry",
+          "Riyadh",
+          "Amsterdam",
+          "Tegucigalpa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Togo?",
+        "a": "Lomé",
+        "c": [
+          "Lomé",
+          "Copenhagen",
+          "San José",
+          "Pretoria"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kyrgyzstan?",
+        "a": "Bishkek",
+        "c": [
+          "Bishkek",
+          "Maseru",
+          "Dili",
+          "Tallinn"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Suriname?",
+        "a": "Paramaribo",
+        "c": [
+          "Paramaribo",
+          "Mexico City",
+          "Kingston",
+          "Wellington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Dominican Republic?",
+        "a": "Santo Domingo",
+        "c": [
+          "Santo Domingo",
+          "Tegucigalpa",
+          "Gitega",
+          "Asunción"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Guatemala?",
+        "a": "Guatemala City",
+        "c": [
+          "Guatemala City",
+          "Managua",
+          "Amman",
+          "Caracas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Algeria?",
+        "a": "Algiers",
+        "c": [
+          "Algiers",
+          "Nicosia",
+          "Gitega",
+          "Gaborone"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Ukraine?",
+        "a": "Kyiv",
+        "c": [
+          "Kyiv",
+          "N'Djamena",
+          "Nuku'alofa",
+          "Sofia"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Croatia?",
+        "a": "Zagreb",
+        "c": [
+          "Zagreb",
+          "Luxembourg",
+          "N'Djamena",
+          "Kuala Lumpur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Equatorial Guinea?",
+        "a": "Ciudad de la Paz",
+        "c": [
+          "Ciudad de la Paz",
+          "Baku",
+          "St. George's",
+          "Bratislava"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Panama?",
+        "a": "Panama City",
+        "c": [
+          "Panama City",
+          "Tirana",
+          "Tashkent",
+          "Ottawa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Belgium?",
+        "a": "Brussels",
+        "c": [
+          "Brussels",
+          "Bangui",
+          "Nairobi",
+          "Maseru"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Rwanda?",
+        "a": "Kigali",
+        "c": [
+          "Kigali",
+          "Vientiane",
+          "Bucharest",
+          "Luanda"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Cape Verde?",
+        "a": "Praia",
+        "c": [
+          "Praia",
+          "Cairo",
+          "Hanoi",
+          "Bandar Seri Begawan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of South Korea?",
+        "a": "Seoul",
+        "c": [
+          "Seoul",
+          "Astana",
+          "Ashgabat",
+          "Muscat"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Senegal?",
+        "a": "Dakar",
+        "c": [
+          "Dakar",
+          "Kinshasa",
+          "Wellington",
+          "Thimphu"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Uruguay?",
+        "a": "Montevideo",
+        "c": [
+          "Montevideo",
+          "Windhoek",
+          "Yaoundé",
+          "Kyiv"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Republic of the Congo?",
+        "a": "Brazzaville",
+        "c": [
+          "Brazzaville",
+          "Abuja",
+          "Monrovia",
+          "Malé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Namibia?",
+        "a": "Windhoek",
+        "c": [
+          "Windhoek",
+          "Sri Jayawardenepura Kotte",
+          "Rabat",
+          "Paris"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Singapore?",
+        "a": "Singapore",
+        "c": [
+          "Singapore",
+          "Ulan Bator",
+          "Brazzaville",
+          "Mexico City"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Finland?",
+        "a": "Helsinki",
+        "c": [
+          "Helsinki",
+          "Lomé",
+          "Prague",
+          "Bratislava"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Egypt?",
+        "a": "Cairo",
+        "c": [
+          "Cairo",
+          "Djibouti",
+          "Chișinău",
+          "Honiara"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Antigua and Barbuda?",
+        "a": "Saint John's",
+        "c": [
+          "Saint John's",
+          "Asunción",
+          "Caracas",
+          "Cairo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Seychelles?",
+        "a": "Victoria",
+        "c": [
+          "Victoria",
+          "Moscow",
+          "Pretoria",
+          "Amsterdam"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kuwait?",
+        "a": "Kuwait City",
+        "c": [
+          "Kuwait City",
+          "Mexico City",
+          "Moscow",
+          "Belmopan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Greece?",
+        "a": "Athens",
+        "c": [
+          "Athens",
+          "Naypyidaw",
+          "Port Vila",
+          "Lisbon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kiribati?",
+        "a": "South Tarawa",
+        "c": [
+          "South Tarawa",
+          "Islamabad",
+          "Riyadh",
+          "Harare"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Cyprus?",
+        "a": "Nicosia",
+        "c": [
+          "Nicosia",
+          "Minsk",
+          "Monrovia",
+          "Porto-Novo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mali?",
+        "a": "Bamako",
+        "c": [
+          "Bamako",
+          "Sarajevo",
+          "Jakarta",
+          "Thimphu"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Eritrea?",
+        "a": "Asmara",
+        "c": [
+          "Asmara",
+          "Luanda",
+          "Kabul",
+          "London"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Tanzania?",
+        "a": "Dodoma",
+        "c": [
+          "Dodoma",
+          "Dushanbe",
+          "Minsk",
+          "Nuku'alofa"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Vietnam?",
+        "a": "Hanoi",
+        "c": [
+          "Hanoi",
+          "Bissau",
+          "Reykjavik",
+          "Kampala"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Chad?",
+        "a": "N'Djamena",
+        "c": [
+          "N'Djamena",
+          "Jerusalem",
+          "Asmara",
+          "Budapest"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Ivory Coast?",
+        "a": "Yamoussoukro",
+        "c": [
+          "Yamoussoukro",
+          "Nassau",
+          "Kinshasa",
+          "Juba"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Georgia?",
+        "a": "Tbilisi",
+        "c": [
+          "Tbilisi",
+          "Kingston",
+          "Quito",
+          "Freetown"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bolivia?",
+        "a": "Sucre",
+        "c": [
+          "Sucre",
+          "Belgrade",
+          "Rome",
+          "Dili"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Denmark?",
+        "a": "Copenhagen",
+        "c": [
+          "Copenhagen",
+          "Pyongyang",
+          "Conakry",
+          "Baku"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Turkmenistan?",
+        "a": "Ashgabat",
+        "c": [
+          "Ashgabat",
+          "Juba",
+          "Dakar",
+          "Washington, D.C."
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Niger?",
+        "a": "Niamey",
+        "c": [
+          "Niamey",
+          "Washington, D.C.",
+          "Astana",
+          "Baku"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Micronesia?",
+        "a": "Palikir",
+        "c": [
+          "Palikir",
+          "Freetown",
+          "Vientiane",
+          "Phnom Penh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bosnia and Herzegovina?",
+        "a": "Sarajevo",
+        "c": [
+          "Sarajevo",
+          "Luxembourg",
+          "Bishkek",
+          "Muscat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of France?",
+        "a": "Paris",
+        "c": [
+          "Paris",
+          "Lusaka",
+          "Windhoek",
+          "Djibouti"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Kazakhstan?",
+        "a": "Astana",
+        "c": [
+          "Astana",
+          "Minsk",
+          "Kyiv",
+          "Riyadh"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Angola?",
+        "a": "Luanda",
+        "c": [
+          "Luanda",
+          "Ljubljana",
+          "Libreville",
+          "Asmara"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of New Zealand?",
+        "a": "Wellington",
+        "c": [
+          "Wellington",
+          "Belmopan",
+          "Victoria",
+          "St. George's"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Saudi Arabia?",
+        "a": "Riyadh",
+        "c": [
+          "Riyadh",
+          "São Tomé",
+          "Tirana",
+          "Dublin"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Montenegro?",
+        "a": "Podgorica",
+        "c": [
+          "Podgorica",
+          "N'Djamena",
+          "Bratislava",
+          "Monrovia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of South Africa?",
+        "a": "Pretoria",
+        "c": [
+          "Pretoria",
+          "Tbilisi",
+          "Tokyo",
+          "Honiara"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Pakistan?",
+        "a": "Islamabad",
+        "c": [
+          "Islamabad",
+          "N'Djamena",
+          "Freetown",
+          "Bratislava"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Sri Lanka?",
+        "a": "Sri Jayawardenepura Kotte",
+        "c": [
+          "Sri Jayawardenepura Kotte",
+          "Washington, D.C.",
+          "Mogadishu",
+          "Copenhagen"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Cameroon?",
+        "a": "Yaoundé",
+        "c": [
+          "Yaoundé",
+          "Budapest",
+          "Praia",
+          "Helsinki"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Liberia?",
+        "a": "Monrovia",
+        "c": [
+          "Monrovia",
+          "Sarajevo",
+          "Nassau",
+          "Palikir"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of United Arab Emirates?",
+        "a": "Abu Dhabi",
+        "c": [
+          "Abu Dhabi",
+          "St. George's",
+          "Hanoi",
+          "Budapest"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Switzerland?",
+        "a": "Bern",
+        "c": [
+          "Bern",
+          "Kigali",
+          "Bogotá",
+          "Pyongyang"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Hungary?",
+        "a": "Budapest",
+        "c": [
+          "Budapest",
+          "Valletta",
+          "Belgrade",
+          "Port Vila"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Libya?",
+        "a": "Tripoli",
+        "c": [
+          "Tripoli",
+          "Khartoum",
+          "Suva",
+          "Yerevan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Vanuatu?",
+        "a": "Port Vila",
+        "c": [
+          "Port Vila",
+          "Dili",
+          "Tunis",
+          "Lisbon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Saint Lucia?",
+        "a": "Castries",
+        "c": [
+          "Castries",
+          "Kuala Lumpur",
+          "Nassau",
+          "Mbabane"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Central African Republic?",
+        "a": "Bangui",
+        "c": [
+          "Bangui",
+          "Mogadishu",
+          "Nuku'alofa",
+          "Baku"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Tajikistan?",
+        "a": "Dushanbe",
+        "c": [
+          "Dushanbe",
+          "Baghdad",
+          "Reykjavik",
+          "Porto-Novo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Ireland?",
+        "a": "Dublin",
+        "c": [
+          "Dublin",
+          "Caracas",
+          "Mogadishu",
+          "Wellington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Yemen?",
+        "a": "Sana'a",
+        "c": [
+          "Sana'a",
+          "Kyiv",
+          "Reykjavik",
+          "Tallinn"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Cuba?",
+        "a": "Havana",
+        "c": [
+          "Havana",
+          "Ulan Bator",
+          "Abuja",
+          "Dushanbe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Azerbaijan?",
+        "a": "Baku",
+        "c": [
+          "Baku",
+          "Stockholm",
+          "Tallinn",
+          "Dili"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Solomon Islands?",
+        "a": "Honiara",
+        "c": [
+          "Honiara",
+          "Tashkent",
+          "Dushanbe",
+          "Djibouti"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Jamaica?",
+        "a": "Kingston",
+        "c": [
+          "Kingston",
+          "Kyiv",
+          "Port Vila",
+          "Jakarta"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Morocco?",
+        "a": "Rabat",
+        "c": [
+          "Rabat",
+          "Tbilisi",
+          "Damascus",
+          "Riyadh"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Trinidad and Tobago?",
+        "a": "Port of Spain",
+        "c": [
+          "Port of Spain",
+          "Amman",
+          "Dhaka",
+          "Georgetown"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Belize?",
+        "a": "Belmopan",
+        "c": [
+          "Belmopan",
+          "Lima",
+          "New Delhi",
+          "Port of Spain"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of China?",
+        "a": "Beijing",
+        "c": [
+          "Beijing",
+          "Havana",
+          "Kuwait City",
+          "Kuala Lumpur"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Samoa?",
+        "a": "Apia",
+        "c": [
+          "Apia",
+          "Stockholm",
+          "Tashkent",
+          "Wellington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Sudan?",
+        "a": "Khartoum",
+        "c": [
+          "Khartoum",
+          "Paris",
+          "Dhaka",
+          "Antananarivo"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Slovakia?",
+        "a": "Bratislava",
+        "c": [
+          "Bratislava",
+          "Dili",
+          "Dushanbe",
+          "Lomé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Burundi?",
+        "a": "Gitega",
+        "c": [
+          "Gitega",
+          "Abuja",
+          "Athens",
+          "Dushanbe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Austria?",
+        "a": "Vienna",
+        "c": [
+          "Vienna",
+          "Ciudad de la Paz",
+          "Moscow",
+          "Copenhagen"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mozambique?",
+        "a": "Maputo",
+        "c": [
+          "Maputo",
+          "Belgrade",
+          "Kabul",
+          "Baku"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Saint Vincent and the Grenadines?",
+        "a": "Kingstown",
+        "c": [
+          "Kingstown",
+          "Vilnius",
+          "Phnom Penh",
+          "Montevideo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Papua New Guinea?",
+        "a": "Port Moresby",
+        "c": [
+          "Port Moresby",
+          "Pristina",
+          "Moroni",
+          "Yaoundé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Turkey?",
+        "a": "Ankara",
+        "c": [
+          "Ankara",
+          "Kigali",
+          "Muscat",
+          "Malé"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Kosovo?",
+        "a": "Pristina",
+        "c": [
+          "Pristina",
+          "Antananarivo",
+          "Pyongyang",
+          "Mbabane"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Grenada?",
+        "a": "St. George's",
+        "c": [
+          "St. George's",
+          "Tripoli",
+          "Port-au-Prince",
+          "Rome"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Cambodia?",
+        "a": "Phnom Penh",
+        "c": [
+          "Phnom Penh",
+          "Madrid",
+          "Accra",
+          "Ashgabat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Portugal?",
+        "a": "Lisbon",
+        "c": [
+          "Lisbon",
+          "Algiers",
+          "Kingston",
+          "Maseru"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of United Kingdom?",
+        "a": "London",
+        "c": [
+          "London",
+          "Lima",
+          "Port Moresby",
+          "Beijing"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Nigeria?",
+        "a": "Abuja",
+        "c": [
+          "Abuja",
+          "Brussels",
+          "Amman",
+          "Ljubljana"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Israel?",
+        "a": "Jerusalem",
+        "c": [
+          "Jerusalem",
+          "Palikir",
+          "Helsinki",
+          "Panama City"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Lebanon?",
+        "a": "Beirut",
+        "c": [
+          "Beirut",
+          "Guatemala City",
+          "Ashgabat",
+          "Port-au-Prince"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Japan?",
+        "a": "Tokyo",
+        "c": [
+          "Tokyo",
+          "Lusaka",
+          "Rome",
+          "Hanoi"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Gambia?",
+        "a": "Banjul",
+        "c": [
+          "Banjul",
+          "Nicosia",
+          "Mogadishu",
+          "Singapore"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Guinea-Bissau?",
+        "a": "Bissau",
+        "c": [
+          "Bissau",
+          "Amsterdam",
+          "Port Moresby",
+          "Ashgabat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Laos?",
+        "a": "Vientiane",
+        "c": [
+          "Vientiane",
+          "St. George's",
+          "Havana",
+          "Kuwait City"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of North Macedonia?",
+        "a": "Skopje",
+        "c": [
+          "Skopje",
+          "Kigali",
+          "Islamabad",
+          "Tbilisi"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Qatar?",
+        "a": "Doha",
+        "c": [
+          "Doha",
+          "Nassau",
+          "Zagreb",
+          "Praia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Zambia?",
+        "a": "Lusaka",
+        "c": [
+          "Lusaka",
+          "Zagreb",
+          "Kampala",
+          "Abuja"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Barbados?",
+        "a": "Bridgetown",
+        "c": [
+          "Bridgetown",
+          "Manila",
+          "Harare",
+          "Malé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Italy?",
+        "a": "Rome",
+        "c": [
+          "Rome",
+          "Freetown",
+          "Buenos Aires",
+          "Ottawa"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Comoros?",
+        "a": "Moroni",
+        "c": [
+          "Moroni",
+          "Bishkek",
+          "Panama City",
+          "Lima"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Albania?",
+        "a": "Tirana",
+        "c": [
+          "Tirana",
+          "Abuja",
+          "Madrid",
+          "Jakarta"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mongolia?",
+        "a": "Ulan Bator",
+        "c": [
+          "Ulan Bator",
+          "London",
+          "Bridgetown",
+          "Lilongwe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Tonga?",
+        "a": "Nuku'alofa",
+        "c": [
+          "Nuku'alofa",
+          "Moscow",
+          "Port of Spain",
+          "Accra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Madagascar?",
+        "a": "Antananarivo",
+        "c": [
+          "Antananarivo",
+          "Asmara",
+          "Port Louis",
+          "Seoul"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Brazil?",
+        "a": "Brasília",
+        "c": [
+          "Brasília",
+          "Reykjavik",
+          "London",
+          "Apia"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Australia?",
+        "a": "Canberra",
+        "c": [
+          "Canberra",
+          "Amsterdam",
+          "Sarajevo",
+          "Apia"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Guyana?",
+        "a": "Georgetown",
+        "c": [
+          "Georgetown",
+          "Beijing",
+          "Sri Jayawardenepura Kotte",
+          "Yamoussoukro"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Slovenia?",
+        "a": "Ljubljana",
+        "c": [
+          "Ljubljana",
+          "Ciudad de la Paz",
+          "Jerusalem",
+          "Palikir"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bhutan?",
+        "a": "Thimphu",
+        "c": [
+          "Thimphu",
+          "Mogadishu",
+          "Skopje",
+          "Lomé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Philippines?",
+        "a": "Manila",
+        "c": [
+          "Manila",
+          "Copenhagen",
+          "Harare",
+          "Helsinki"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Chile?",
+        "a": "Santiago",
+        "c": [
+          "Santiago",
+          "Maputo",
+          "Brasília",
+          "Pretoria"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Haiti?",
+        "a": "Port-au-Prince",
+        "c": [
+          "Port-au-Prince",
+          "San Salvador",
+          "Libreville",
+          "Antananarivo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of São Tomé and Príncipe?",
+        "a": "São Tomé",
+        "c": [
+          "São Tomé",
+          "Guatemala City",
+          "Skopje",
+          "Rabat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mauritius?",
+        "a": "Port Louis",
+        "c": [
+          "Port Louis",
+          "Beijing",
+          "Oslo",
+          "Kingston"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bahrain?",
+        "a": "Manama",
+        "c": [
+          "Manama",
+          "Nouakchott",
+          "Kathmandu",
+          "Mogadishu"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mexico?",
+        "a": "Mexico City",
+        "c": [
+          "Mexico City",
+          "Tripoli",
+          "Palikir",
+          "South Tarawa"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Argentina?",
+        "a": "Buenos Aires",
+        "c": [
+          "Buenos Aires",
+          "Bridgetown",
+          "Copenhagen",
+          "Ankara"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Nepal?",
+        "a": "Kathmandu",
+        "c": [
+          "Kathmandu",
+          "Copenhagen",
+          "Harare",
+          "Moscow"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Sweden?",
+        "a": "Stockholm",
+        "c": [
+          "Stockholm",
+          "Singapore",
+          "Sri Jayawardenepura Kotte",
+          "Kampala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Sierra Leone?",
+        "a": "Freetown",
+        "c": [
+          "Freetown",
+          "Porto-Novo",
+          "Lomé",
+          "Zagreb"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Eswatini?",
+        "a": "Mbabane",
+        "c": [
+          "Mbabane",
+          "Tunis",
+          "Beijing",
+          "Lilongwe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Spain?",
+        "a": "Madrid",
+        "c": [
+          "Madrid",
+          "São Tomé",
+          "Monrovia",
+          "Port Louis"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Colombia?",
+        "a": "Bogotá",
+        "c": [
+          "Bogotá",
+          "Tokyo",
+          "St. George's",
+          "Bratislava"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Djibouti?",
+        "a": "Djibouti",
+        "c": [
+          "Djibouti",
+          "Ciudad de la Paz",
+          "Port Louis",
+          "Tripoli"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of El Salvador?",
+        "a": "San Salvador",
+        "c": [
+          "San Salvador",
+          "Port Vila",
+          "Tehran",
+          "Moroni"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Honduras?",
+        "a": "Tegucigalpa",
+        "c": [
+          "Tegucigalpa",
+          "Caracas",
+          "Georgetown",
+          "Stockholm"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kenya?",
+        "a": "Nairobi",
+        "c": [
+          "Nairobi",
+          "Tegucigalpa",
+          "New Delhi",
+          "São Tomé"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Malta?",
+        "a": "Valletta",
+        "c": [
+          "Valletta",
+          "Ottawa",
+          "Kingston",
+          "Niamey"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Latvia?",
+        "a": "Riga",
+        "c": [
+          "Riga",
+          "Banjul",
+          "Beijing",
+          "Beirut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Gabon?",
+        "a": "Libreville",
+        "c": [
+          "Libreville",
+          "Freetown",
+          "Castries",
+          "São Tomé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Timor-Leste?",
+        "a": "Dili",
+        "c": [
+          "Dili",
+          "Dhaka",
+          "Doha",
+          "Tashkent"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Lesotho?",
+        "a": "Maseru",
+        "c": [
+          "Maseru",
+          "Bucharest",
+          "Paris",
+          "Port Vila"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of United States?",
+        "a": "Washington, D.C.",
+        "c": [
+          "Washington, D.C.",
+          "Dhaka",
+          "Kampala",
+          "Panama City"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Thailand?",
+        "a": "Bangkok",
+        "c": [
+          "Bangkok",
+          "Doha",
+          "Canberra",
+          "Paris"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of India?",
+        "a": "New Delhi",
+        "c": [
+          "New Delhi",
+          "Bern",
+          "Porto-Novo",
+          "Accra"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Lithuania?",
+        "a": "Vilnius",
+        "c": [
+          "Vilnius",
+          "Bucharest",
+          "Luxembourg",
+          "Yaoundé"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Zimbabwe?",
+        "a": "Harare",
+        "c": [
+          "Harare",
+          "Doha",
+          "Malé",
+          "Port Louis"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Maldives?",
+        "a": "Malé",
+        "c": [
+          "Malé",
+          "Vienna",
+          "Astana",
+          "Georgetown"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Tunisia?",
+        "a": "Tunis",
+        "c": [
+          "Tunis",
+          "Addis Ababa",
+          "Gitega",
+          "Canberra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Estonia?",
+        "a": "Tallinn",
+        "c": [
+          "Tallinn",
+          "Sarajevo",
+          "Nicosia",
+          "Manama"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bangladesh?",
+        "a": "Dhaka",
+        "c": [
+          "Dhaka",
+          "Tripoli",
+          "Thimphu",
+          "Rome"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Uzbekistan?",
+        "a": "Tashkent",
+        "c": [
+          "Tashkent",
+          "St. George's",
+          "Nuku'alofa",
+          "Sana'a"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Ghana?",
+        "a": "Accra",
+        "c": [
+          "Accra",
+          "Paris",
+          "Bissau",
+          "Riga"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Norway?",
+        "a": "Oslo",
+        "c": [
+          "Oslo",
+          "Ottawa",
+          "London",
+          "Seoul"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Somalia?",
+        "a": "Mogadishu",
+        "c": [
+          "Mogadishu",
+          "Asunción",
+          "Caracas",
+          "Beijing"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bahamas?",
+        "a": "Nassau",
+        "c": [
+          "Nassau",
+          "Ankara",
+          "Tashkent",
+          "Port Louis"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Oman?",
+        "a": "Muscat",
+        "c": [
+          "Muscat",
+          "Reykjavik",
+          "Kuwait City",
+          "Victoria"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Luxembourg?",
+        "a": "Luxembourg",
+        "c": [
+          "Luxembourg",
+          "Manila",
+          "Gitega",
+          "Jerusalem"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Iraq?",
+        "a": "Baghdad",
+        "c": [
+          "Baghdad",
+          "Bissau",
+          "Kinshasa",
+          "Yaoundé"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Mauritania?",
+        "a": "Nouakchott",
+        "c": [
+          "Nouakchott",
+          "Sana'a",
+          "Apia",
+          "Sri Jayawardenepura Kotte"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Canada?",
+        "a": "Ottawa",
+        "c": [
+          "Ottawa",
+          "Doha",
+          "Saint John's",
+          "Ashgabat"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Myanmar?",
+        "a": "Naypyidaw",
+        "c": [
+          "Naypyidaw",
+          "Praia",
+          "Windhoek",
+          "Maputo"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Malaysia?",
+        "a": "Kuala Lumpur",
+        "c": [
+          "Kuala Lumpur",
+          "Beirut",
+          "Georgetown",
+          "Sana'a"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Uganda?",
+        "a": "Kampala",
+        "c": [
+          "Kampala",
+          "Santiago",
+          "Mexico City",
+          "Belmopan"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Iran?",
+        "a": "Tehran",
+        "c": [
+          "Tehran",
+          "Bucharest",
+          "Juba",
+          "Victoria"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Romania?",
+        "a": "Bucharest",
+        "c": [
+          "Bucharest",
+          "Budapest",
+          "Tbilisi",
+          "Yerevan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Syria?",
+        "a": "Damascus",
+        "c": [
+          "Damascus",
+          "Accra",
+          "Kabul",
+          "Vilnius"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Fiji?",
+        "a": "Suva",
+        "c": [
+          "Suva",
+          "Tokyo",
+          "Gaborone",
+          "Nouakchott"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Netherlands?",
+        "a": "Amsterdam",
+        "c": [
+          "Amsterdam",
+          "Juba",
+          "Managua",
+          "Lilongwe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Peru?",
+        "a": "Lima",
+        "c": [
+          "Lima",
+          "Conakry",
+          "Kuala Lumpur",
+          "Porto-Novo"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Botswana?",
+        "a": "Gaborone",
+        "c": [
+          "Gaborone",
+          "Porto-Novo",
+          "Paris",
+          "Tegucigalpa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Afghanistan?",
+        "a": "Kabul",
+        "c": [
+          "Kabul",
+          "Bandar Seri Begawan",
+          "Minsk",
+          "Khartoum"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Serbia?",
+        "a": "Belgrade",
+        "c": [
+          "Belgrade",
+          "Canberra",
+          "Accra",
+          "Dublin"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Czechia?",
+        "a": "Prague",
+        "c": [
+          "Prague",
+          "Kigali",
+          "Kingstown",
+          "Phnom Penh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Poland?",
+        "a": "Warsaw",
+        "c": [
+          "Warsaw",
+          "Canberra",
+          "Bangui",
+          "Sucre"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Benin?",
+        "a": "Porto-Novo",
+        "c": [
+          "Porto-Novo",
+          "Rabat",
+          "Nuku'alofa",
+          "Reykjavik"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Moldova?",
+        "a": "Chișinău",
+        "c": [
+          "Chișinău",
+          "Castries",
+          "Libreville",
+          "Wellington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Russia?",
+        "a": "Moscow",
+        "c": [
+          "Moscow",
+          "Yamoussoukro",
+          "Stockholm",
+          "Tallinn"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Indonesia?",
+        "a": "Jakarta",
+        "c": [
+          "Jakarta",
+          "Castries",
+          "Rome",
+          "Apia"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Nicaragua?",
+        "a": "Managua",
+        "c": [
+          "Managua",
+          "Manama",
+          "Bucharest",
+          "Praia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Armenia?",
+        "a": "Yerevan",
+        "c": [
+          "Yerevan",
+          "Santo Domingo",
+          "Copenhagen",
+          "Panama City"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Belarus?",
+        "a": "Minsk",
+        "c": [
+          "Minsk",
+          "Brasília",
+          "Jakarta",
+          "Apia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Ethiopia?",
+        "a": "Addis Ababa",
+        "c": [
+          "Addis Ababa",
+          "Athens",
+          "Manama",
+          "Bandar Seri Begawan"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Costa Rica?",
+        "a": "San José",
+        "c": [
+          "San José",
+          "Freetown",
+          "Port Vila",
+          "Beijing"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Jordan?",
+        "a": "Amman",
+        "c": [
+          "Amman",
+          "Nairobi",
+          "Pretoria",
+          "Sofia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Germany?",
+        "a": "Berlin",
+        "c": [
+          "Berlin",
+          "Accra",
+          "Juba",
+          "Beijing"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Ecuador?",
+        "a": "Quito",
+        "c": [
+          "Quito",
+          "Rabat",
+          "New Delhi",
+          "Phnom Penh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of North Korea?",
+        "a": "Pyongyang",
+        "c": [
+          "Pyongyang",
+          "Panama City",
+          "Managua",
+          "Buenos Aires"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Iceland?",
+        "a": "Reykjavik",
+        "c": [
+          "Reykjavik",
+          "Madrid",
+          "Bamako",
+          "Nairobi"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of South Sudan?",
+        "a": "Juba",
+        "c": [
+          "Juba",
+          "Vienna",
+          "Prague",
+          "Jakarta"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Malawi?",
+        "a": "Lilongwe",
+        "c": [
+          "Lilongwe",
+          "Panama City",
+          "Brussels",
+          "Tirana"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Burkina Faso?",
+        "a": "Ouagadougou",
+        "c": [
+          "Ouagadougou",
+          "Budapest",
+          "Brazzaville",
+          "Sofia"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of DR Congo?",
+        "a": "Kinshasa",
+        "c": [
+          "Kinshasa",
+          "Jakarta",
+          "Yamoussoukro",
+          "Wellington"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Venezuela?",
+        "a": "Caracas",
+        "c": [
+          "Caracas",
+          "Tallinn",
+          "Buenos Aires",
+          "Algiers"
+        ],
+        "difficulty": "novice"
+      },
+      {
+        "q": "What is the capital of Brunei?",
+        "a": "Bandar Seri Begawan",
+        "c": [
+          "Bandar Seri Begawan",
+          "Malé",
+          "Asunción",
+          "Abuja"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Paraguay?",
+        "a": "Asunción",
+        "c": [
+          "Asunción",
+          "Belmopan",
+          "Pristina",
+          "Gaborone"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Bulgaria?",
+        "a": "Sofia",
+        "c": [
+          "Sofia",
+          "Muscat",
+          "Tashkent",
+          "Kingstown"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Rivers": [
+      {
+        "q": "The Nile River ends in which country?",
+        "a": "Egypt",
+        "c": [
+          "Egypt",
+          "Tanzania",
+          "Israel",
+          "Mauritania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Amazon River flows massively through which country?",
+        "a": "Brazil",
+        "c": [
+          "Brazil",
+          "South Sudan",
+          "Jordan",
+          "Uzbekistan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Yangtze River is the longest river in which country?",
+        "a": "China",
+        "c": [
+          "China",
+          "Malawi",
+          "Iceland",
+          "Mauritius"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Mississippi River runs straight through which country?",
+        "a": "United States",
+        "c": [
+          "United States",
+          "Sri Lanka",
+          "Kazakhstan",
+          "Cape Verde"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Yenisei River flows north into the Arctic Ocean from which country?",
+        "a": "Russia",
+        "c": [
+          "Russia",
+          "Mali",
+          "Turkey",
+          "Sweden"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Yellow River is considered the cradle of civilization for which country?",
+        "a": "China",
+        "c": [
+          "China",
+          "South Korea",
+          "Germany",
+          "Slovakia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Ob River is a major waterway in which massive nation?",
+        "a": "Russia",
+        "c": [
+          "Russia",
+          "Spain",
+          "Sri Lanka",
+          "Guinea"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Parana River flows heavily through Brazil and which other nation?",
+        "a": "Argentina",
+        "c": [
+          "Argentina",
+          "Grenada",
+          "Kiribati",
+          "Kenya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Congo River is the deepest river in the world, located in which country?",
+        "a": "DR Congo",
+        "c": [
+          "DR Congo",
+          "Ivory Coast",
+          "Guinea",
+          "Romania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Amur River forms the border between Russia and which country?",
+        "a": "China",
+        "c": [
+          "China",
+          "Netherlands",
+          "Togo",
+          "Czechia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Lena River is the easternmost of the major Siberian rivers in which country?",
+        "a": "Russia",
+        "c": [
+          "Russia",
+          "South Sudan",
+          "Saint Lucia",
+          "Israel"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Mekong River creates the massive delta in which country?",
+        "a": "Vietnam",
+        "c": [
+          "Vietnam",
+          "Canada",
+          "Bangladesh",
+          "Slovakia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Mackenzie River is the longest river system in which country?",
+        "a": "Canada",
+        "c": [
+          "Canada",
+          "Sudan",
+          "Estonia",
+          "Burundi"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Niger River creates a massive inland delta in which sub-Saharan country?",
+        "a": "Mali",
+        "c": [
+          "Mali",
+          "Bahamas",
+          "Kazakhstan",
+          "Poland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Murray River is the longest river in which country?",
+        "a": "Australia",
+        "c": [
+          "Australia",
+          "Belarus",
+          "Yemen",
+          "Israel"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Tocantins River is completely contained within which South American country?",
+        "a": "Brazil",
+        "c": [
+          "Brazil",
+          "Uruguay",
+          "Nicaragua",
+          "Zimbabwe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Volga River is the longest river in Europe, primarily in which country?",
+        "a": "Russia",
+        "c": [
+          "Russia",
+          "Sri Lanka",
+          "Argentina",
+          "Guyana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Indus River is the lifeline of which South Asian country?",
+        "a": "Pakistan",
+        "c": [
+          "Pakistan",
+          "Indonesia",
+          "Rwanda",
+          "Trinidad and Tobago"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Ganges River flows from the Himalayas through India and ends in which nation?",
+        "a": "Bangladesh",
+        "c": [
+          "Bangladesh",
+          "Syria",
+          "Barbados",
+          "Nepal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Danube River passes through four capital cities before ending in which country?",
+        "a": "Romania",
+        "c": [
+          "Romania",
+          "Papua New Guinea",
+          "Poland",
+          "Trinidad and Tobago"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Mountains": [
+      {
+        "q": "Mount Everest, the highest peak in the world, sits on the border of Nepal and which country?",
+        "a": "China",
+        "c": [
+          "China",
+          "Tunisia",
+          "Albania",
+          "Croatia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "K2, the second highest peak, is located on the border between China and which country?",
+        "a": "Pakistan",
+        "c": [
+          "Pakistan",
+          "Belgium",
+          "Colombia",
+          "Kiribati"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Kangchenjunga is located on the border of Nepal and which country?",
+        "a": "India",
+        "c": [
+          "India",
+          "South Korea",
+          "Venezuela",
+          "Australia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Kilimanjaro, the highest peak in Africa, is in which country?",
+        "a": "Tanzania",
+        "c": [
+          "Tanzania",
+          "Latvia",
+          "China",
+          "Mauritania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Elbrus, the highest peak in Europe, is in which country?",
+        "a": "Russia",
+        "c": [
+          "Russia",
+          "Czechia",
+          "São Tomé and Príncipe",
+          "Moldova"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Aconcagua, the highest mountain outside of Asia, is in which country?",
+        "a": "Argentina",
+        "c": [
+          "Argentina",
+          "Cameroon",
+          "Vanuatu",
+          "Serbia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount McKinley (Denali), the highest peak in North America, is in which country?",
+        "a": "United States",
+        "c": [
+          "United States",
+          "Jamaica",
+          "Armenia",
+          "Uzbekistan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Blanc is the highest peak in the Alps, shared by Italy and which country?",
+        "a": "France",
+        "c": [
+          "France",
+          "North Korea",
+          "Denmark",
+          "Estonia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Fuji is a highly symmetrical volcano in which country?",
+        "a": "Japan",
+        "c": [
+          "Japan",
+          "Lebanon",
+          "Portugal",
+          "Kazakhstan"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Cook (Aoraki) is the highest mountain in which country?",
+        "a": "New Zealand",
+        "c": [
+          "New Zealand",
+          "Netherlands",
+          "Eswatini",
+          "Comoros"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Matterhorn is a famous pyramidal peak in the Alps on the border of Italy and which country?",
+        "a": "Switzerland",
+        "c": [
+          "Switzerland",
+          "Chad",
+          "North Korea",
+          "Lebanon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Logan is the highest mountain in which country?",
+        "a": "Canada",
+        "c": [
+          "Canada",
+          "Switzerland",
+          "Myanmar",
+          "Togo"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Vinson is the highest peak in which remote region?",
+        "a": "Antarctica",
+        "c": [
+          "Antarctica",
+          "Estonia",
+          "DR Congo",
+          "Ukraine"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Kosciuszko is the highest mainland mountain in which country?",
+        "a": "Australia",
+        "c": [
+          "Australia",
+          "Tanzania",
+          "Zimbabwe",
+          "Cyprus"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Ararat, said to be the resting place of Noah's Ark, is in which country?",
+        "a": "Turkey",
+        "c": [
+          "Turkey",
+          "Afghanistan",
+          "Kazakhstan",
+          "Samoa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Pico de Orizaba, the highest volcano in North America, is in which country?",
+        "a": "Mexico",
+        "c": [
+          "Mexico",
+          "Yemen",
+          "Cuba",
+          "Cameroon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Toubkal, the highest peak in the Atlas Mountains, is in which country?",
+        "a": "Morocco",
+        "c": [
+          "Morocco",
+          "Mauritius",
+          "Togo",
+          "Bosnia and Herzegovina"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Kinabalu is a visually stunning mountain in which Southeast Asian country?",
+        "a": "Malaysia",
+        "c": [
+          "Malaysia",
+          "Moldova",
+          "India",
+          "Ivory Coast"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Table Mountain famously overlooks the capital city of which country?",
+        "a": "South Africa",
+        "c": [
+          "South Africa",
+          "Thailand",
+          "Comoros",
+          "Georgia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Olympus, the mythological home of the gods, is in which country?",
+        "a": "Greece",
+        "c": [
+          "Greece",
+          "Burundi",
+          "Cuba",
+          "Mauritania"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Neighbors": [],
+    "Languages": [
+      {
+        "q": "Which language is primarily spoken in Guinea?",
+        "a": "French",
+        "c": [
+          "French",
+          "Georgian",
+          "Sorani",
+          "Filipino"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Togo?",
+        "a": "French",
+        "c": [
+          "French",
+          "Catalan",
+          "Slovak",
+          "Tswana"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Kyrgyzstan?",
+        "a": "Kyrgyz",
+        "c": [
+          "Kyrgyz",
+          "Dutch",
+          "Armenian",
+          "Azerbaijani"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Suriname?",
+        "a": "Dutch",
+        "c": [
+          "Dutch",
+          "Dari",
+          "Somali",
+          "Amharic"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Dominican Republic?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Northern Sotho",
+          "Belarusian",
+          "Tajik"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Guatemala?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Thai",
+          "Tonga",
+          "Tigrinya"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Algeria?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Armenian",
+          "Mauritian Creole",
+          "Montenegrin"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Ukraine?",
+        "a": "Ukrainian",
+        "c": [
+          "Ukrainian",
+          "Ndonga",
+          "Norwegian Nynorsk",
+          "Irish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Croatia?",
+        "a": "Croatian",
+        "c": [
+          "Croatian",
+          "Swahili",
+          "Herero",
+          "Bulgarian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Equatorial Guinea?",
+        "a": "French",
+        "c": [
+          "French",
+          "Tongan",
+          "Guaraní",
+          "Luxembourgish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Panama?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Tswana",
+          "German",
+          "Sinhala"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Belgium?",
+        "a": "German",
+        "c": [
+          "German",
+          "Czech",
+          "Malay",
+          "Tigrinya"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Cape Verde?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Persian (Farsi)",
+          "Serbian",
+          "Belarusian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in South Korea?",
+        "a": "Korean",
+        "c": [
+          "Korean",
+          "Romanian",
+          "Sami",
+          "Maltese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Senegal?",
+        "a": "French",
+        "c": [
+          "French",
+          "Tamil",
+          "Berber",
+          "Maldivian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Uruguay?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Mauritian Creole",
+          "Guaraní",
+          "Aymara"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Republic of the Congo?",
+        "a": "French",
+        "c": [
+          "French",
+          "Lithuanian",
+          "Chibarwe",
+          "Mauritian Creole"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Namibia?",
+        "a": "Afrikaans",
+        "c": [
+          "Afrikaans",
+          "English",
+          "Danish",
+          "Romansh"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Finland?",
+        "a": "Finnish",
+        "c": [
+          "Finnish",
+          "Khmer",
+          "Latvian",
+          "Czech"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Egypt?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Dutch",
+          "Kyrgyz",
+          "Aymara"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Seychelles?",
+        "a": "Seychellois Creole",
+        "c": [
+          "Seychellois Creole",
+          "Slovene",
+          "Romansh",
+          "Southern Sotho"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Kuwait?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "English",
+          "Khoisan",
+          "Mauritian Creole"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Greece?",
+        "a": "Greek",
+        "c": [
+          "Greek",
+          "Tswana",
+          "Dutch",
+          "Herero"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Cyprus?",
+        "a": "Greek",
+        "c": [
+          "Greek",
+          "Russian",
+          "Swiss German",
+          "Kazakh"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Mali?",
+        "a": "French",
+        "c": [
+          "French",
+          "Tonga",
+          "Ndonga",
+          "Galician"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Eritrea?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Herero",
+          "Dari",
+          "Hebrew"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Vietnam?",
+        "a": "Vietnamese",
+        "c": [
+          "Vietnamese",
+          "Indonesian",
+          "Maldivian",
+          "Pashto"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Chad?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Mongolian",
+          "Swazi",
+          "Serbian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Ivory Coast?",
+        "a": "French",
+        "c": [
+          "French",
+          "Northern Sotho",
+          "Fijian",
+          "Herero"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Georgia?",
+        "a": "Georgian",
+        "c": [
+          "Georgian",
+          "Swazi",
+          "Northern Sotho",
+          "Lingala"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bolivia?",
+        "a": "Aymara",
+        "c": [
+          "Aymara",
+          "Mongolian",
+          "Macedonian",
+          "Indonesian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Denmark?",
+        "a": "Danish",
+        "c": [
+          "Danish",
+          "Japanese",
+          "Southern Sotho",
+          "Slovak"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Turkmenistan?",
+        "a": "Russian",
+        "c": [
+          "Russian",
+          "Danish",
+          "Hiri Motu",
+          "Mauritian Creole"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Niger?",
+        "a": "French",
+        "c": [
+          "French",
+          "Bislama",
+          "Belizean Creole",
+          "Comorian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bosnia and Herzegovina?",
+        "a": "Bosnian",
+        "c": [
+          "Bosnian",
+          "Serbian",
+          "Zulu",
+          "Jamaican Patois"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in France?",
+        "a": "French",
+        "c": [
+          "French",
+          "Georgian",
+          "Tajik",
+          "Danish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Kazakhstan?",
+        "a": "Kazakh",
+        "c": [
+          "Kazakh",
+          "Hebrew",
+          "Spanish",
+          "Korean"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Angola?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Maltese",
+          "Danish",
+          "Pashto"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Saudi Arabia?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Montenegrin",
+          "Slovene",
+          "Quechua"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Montenegro?",
+        "a": "Montenegrin",
+        "c": [
+          "Montenegrin",
+          "Turkish",
+          "Chibarwe",
+          "Norwegian Bokmål"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in South Africa?",
+        "a": "Afrikaans",
+        "c": [
+          "Afrikaans",
+          "Southern Sotho",
+          "Hiri Motu",
+          "Zimbabwean Sign Language"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Sri Lanka?",
+        "a": "Sinhala",
+        "c": [
+          "Sinhala",
+          "Tamil",
+          "German",
+          "Azerbaijani"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in United Arab Emirates?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Uzbek",
+          "Chinese",
+          "Māori"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Switzerland?",
+        "a": "French",
+        "c": [
+          "French",
+          "Italian",
+          "Swiss German",
+          "Catalan"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Hungary?",
+        "a": "Hungarian",
+        "c": [
+          "Hungarian",
+          "Russian",
+          "Seychellois Creole",
+          "Portuguese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Libya?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Swahili",
+          "Tajik",
+          "Zimbabwean Sign Language"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Vanuatu?",
+        "a": "Bislama",
+        "c": [
+          "Bislama",
+          "Lingala",
+          "Hungarian",
+          "Upper Guinea Creole"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Central African Republic?",
+        "a": "French",
+        "c": [
+          "French",
+          "Swazi",
+          "Malay",
+          "Romansh"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Tajikistan?",
+        "a": "Russian",
+        "c": [
+          "Russian",
+          "Northern Sotho",
+          "Urdu",
+          "Chewa"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Yemen?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Urdu",
+          "Hebrew",
+          "Luxembourgish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Cuba?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Upper Guinea Creole",
+          "Estonian",
+          "Belizean Creole"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Azerbaijan?",
+        "a": "Azerbaijani",
+        "c": [
+          "Azerbaijani",
+          "Georgian",
+          "German",
+          "Chibarwe"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Morocco?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Khoisan",
+          "Fiji Hindi",
+          "Bosnian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Belize?",
+        "a": "Belizean Creole",
+        "c": [
+          "Belizean Creole",
+          "Maldivian",
+          "Māori",
+          "Swahili"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in China?",
+        "a": "Chinese",
+        "c": [
+          "Chinese",
+          "Mongolian",
+          "Tswana",
+          "Norwegian Bokmål"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Sudan?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Zulu",
+          "Bislama",
+          "Fiji Hindi"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Slovakia?",
+        "a": "Slovak",
+        "c": [
+          "Slovak",
+          "Vietnamese",
+          "Serbian",
+          "Indonesian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Burundi?",
+        "a": "French",
+        "c": [
+          "French",
+          "Estonian",
+          "Tajik",
+          "Greek"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Austria?",
+        "a": "German",
+        "c": [
+          "German",
+          "Urdu",
+          "Maltese",
+          "Aymara"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Mozambique?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Swiss German",
+          "Berber",
+          "Montenegrin"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Turkey?",
+        "a": "Turkish",
+        "c": [
+          "Turkish",
+          "Polish",
+          "Montenegrin",
+          "Hiri Motu"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Kosovo?",
+        "a": "Albanian",
+        "c": [
+          "Albanian",
+          "Swahili",
+          "Fijian",
+          "Malagasy"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Cambodia?",
+        "a": "Khmer",
+        "c": [
+          "Khmer",
+          "Khoekhoe",
+          "Filipino",
+          "Kwangali"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Portugal?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Latvian",
+          "Kalanga",
+          "Southern Sotho"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Israel?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Samoan",
+          "Amharic",
+          "Bulgarian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Lebanon?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Mauritian Creole",
+          "Slovak",
+          "Indonesian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Japan?",
+        "a": "Japanese",
+        "c": [
+          "Japanese",
+          "Southern Sotho",
+          "Ndau",
+          "Sotho"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Guinea-Bissau?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Swedish",
+          "Russian",
+          "Lithuanian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Laos?",
+        "a": "Lao",
+        "c": [
+          "Lao",
+          "Turkmen",
+          "Tsonga",
+          "Shona"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in North Macedonia?",
+        "a": "Macedonian",
+        "c": [
+          "Macedonian",
+          "Czech",
+          "Azerbaijani",
+          "Tswana"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Qatar?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Mauritian Creole",
+          "Icelandic",
+          "Southern Ndebele"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Italy?",
+        "a": "Italian",
+        "c": [
+          "Italian",
+          "Slovene",
+          "English",
+          "Vietnamese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Comoros?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Ukrainian",
+          "Urdu",
+          "Jamaican Patois"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Albania?",
+        "a": "Albanian",
+        "c": [
+          "Albanian",
+          "Mauritian Creole",
+          "Afrikaans",
+          "Norwegian Bokmål"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Mongolia?",
+        "a": "Mongolian",
+        "c": [
+          "Mongolian",
+          "Lingala",
+          "Bislama",
+          "Dzongkha"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Madagascar?",
+        "a": "French",
+        "c": [
+          "French",
+          "Serbian",
+          "Upper Guinea Creole",
+          "Herero"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Brazil?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Nepali",
+          "Bosnian",
+          "Albanian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Slovenia?",
+        "a": "Slovene",
+        "c": [
+          "Slovene",
+          "Persian (Farsi)",
+          "Basque",
+          "Macedonian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bhutan?",
+        "a": "Dzongkha",
+        "c": [
+          "Dzongkha",
+          "Swiss German",
+          "Tok Pisin",
+          "Catalan"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Chile?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Azerbaijani",
+          "Khmer",
+          "Catalan"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Haiti?",
+        "a": "French",
+        "c": [
+          "French",
+          "Bislama",
+          "Polish",
+          "Vietnamese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in São Tomé and Príncipe?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Nepali",
+          "Lao",
+          "Norwegian Bokmål"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bahrain?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Greek",
+          "Irish",
+          "Bengali"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Mexico?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Kyrgyz",
+          "Finnish",
+          "Fijian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Argentina?",
+        "a": "Guaraní",
+        "c": [
+          "Guaraní",
+          "French",
+          "Upper Guinea Creole",
+          "Lingala"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Nepal?",
+        "a": "Nepali",
+        "c": [
+          "Nepali",
+          "English",
+          "Uzbek",
+          "Azerbaijani"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Sweden?",
+        "a": "Swedish",
+        "c": [
+          "Swedish",
+          "Aramaic",
+          "Pashto",
+          "Berber"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Spain?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Venda",
+          "Georgian",
+          "Danish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Colombia?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Maltese",
+          "Sinhala",
+          "Dutch"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Djibouti?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Southern Ndebele",
+          "Polish",
+          "Chinese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in El Salvador?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Māori",
+          "Lingala",
+          "Filipino"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Honduras?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Swazi",
+          "Kazakh",
+          "Kalanga"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Latvia?",
+        "a": "Latvian",
+        "c": [
+          "Latvian",
+          "Azerbaijani",
+          "Danish",
+          "Chewa"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Gabon?",
+        "a": "French",
+        "c": [
+          "French",
+          "Tok Pisin",
+          "Korean",
+          "German"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Timor-Leste?",
+        "a": "Portuguese",
+        "c": [
+          "Portuguese",
+          "Swazi",
+          "Swedish",
+          "Kirundi"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Thailand?",
+        "a": "Thai",
+        "c": [
+          "Thai",
+          "Japanese",
+          "Serbian",
+          "Amharic"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Lithuania?",
+        "a": "Lithuanian",
+        "c": [
+          "Lithuanian",
+          "Latvian",
+          "Kirundi",
+          "Tsonga"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Zimbabwe?",
+        "a": "Chibarwe",
+        "c": [
+          "Chibarwe",
+          "Swazi",
+          "Maltese",
+          "Berber"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Maldives?",
+        "a": "Maldivian",
+        "c": [
+          "Maldivian",
+          "Luxembourgish",
+          "Albanian",
+          "Armenian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Tunisia?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Tajik",
+          "Hungarian",
+          "Afrikaans"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Estonia?",
+        "a": "Estonian",
+        "c": [
+          "Estonian",
+          "Seychellois Creole",
+          "Xhosa",
+          "Dzongkha"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bangladesh?",
+        "a": "Bengali",
+        "c": [
+          "Bengali",
+          "Samoan",
+          "Swahili",
+          "Dzongkha"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Uzbekistan?",
+        "a": "Russian",
+        "c": [
+          "Russian",
+          "Berber",
+          "Hiri Motu",
+          "Tshiluba"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Norway?",
+        "a": "Norwegian Nynorsk",
+        "c": [
+          "Norwegian Nynorsk",
+          "Swiss German",
+          "Sotho",
+          "Filipino"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Somalia?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Lao",
+          "Georgian",
+          "Slovene"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Oman?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Comorian",
+          "Lingala",
+          "Ukrainian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Luxembourg?",
+        "a": "German",
+        "c": [
+          "German",
+          "Kikongo",
+          "Tswana",
+          "Shona"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Iraq?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "French",
+          "Malay",
+          "Dari"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Mauritania?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Hungarian",
+          "Turkish",
+          "Vietnamese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Myanmar?",
+        "a": "Burmese",
+        "c": [
+          "Burmese",
+          "Hindi",
+          "Georgian",
+          "Slovene"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Iran?",
+        "a": "Persian (Farsi)",
+        "c": [
+          "Persian (Farsi)",
+          "Zulu",
+          "Afrikaans",
+          "Northern Sotho"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Romania?",
+        "a": "Romanian",
+        "c": [
+          "Romanian",
+          "New Zealand Sign Language",
+          "Danish",
+          "Khoisan"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Syria?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Bengali",
+          "Galician",
+          "Sango"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Netherlands?",
+        "a": "Dutch",
+        "c": [
+          "Dutch",
+          "Norwegian Bokmål",
+          "Swedish",
+          "Swiss German"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Peru?",
+        "a": "Aymara",
+        "c": [
+          "Aymara",
+          "Lao",
+          "Quechua",
+          "Romanian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Afghanistan?",
+        "a": "Dari",
+        "c": [
+          "Dari",
+          "Armenian",
+          "Nepali",
+          "Hebrew"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Serbia?",
+        "a": "Serbian",
+        "c": [
+          "Serbian",
+          "Tamil",
+          "Icelandic",
+          "Galician"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Czechia?",
+        "a": "Czech",
+        "c": [
+          "Czech",
+          "Northern Ndebele",
+          "Bislama",
+          "Persian (Farsi)"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Poland?",
+        "a": "Polish",
+        "c": [
+          "Polish",
+          "Pashto",
+          "Latvian",
+          "Hebrew"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Benin?",
+        "a": "French",
+        "c": [
+          "French",
+          "Spanish",
+          "Filipino",
+          "Georgian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Moldova?",
+        "a": "Romanian",
+        "c": [
+          "Romanian",
+          "Norwegian Bokmål",
+          "Jamaican Patois",
+          "Slovene"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Russia?",
+        "a": "Russian",
+        "c": [
+          "Russian",
+          "Guaraní",
+          "Fiji Hindi",
+          "Hebrew"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Indonesia?",
+        "a": "Indonesian",
+        "c": [
+          "Indonesian",
+          "English",
+          "Azerbaijani",
+          "Khoekhoe"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Nicaragua?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Filipino",
+          "Estonian",
+          "Polish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Armenia?",
+        "a": "Armenian",
+        "c": [
+          "Armenian",
+          "Southern Sotho",
+          "Latvian",
+          "Turkish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Belarus?",
+        "a": "Belarusian",
+        "c": [
+          "Belarusian",
+          "Lingala",
+          "Dzongkha",
+          "Jamaican Patois"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Ethiopia?",
+        "a": "Amharic",
+        "c": [
+          "Amharic",
+          "Nepali",
+          "Armenian",
+          "Pashto"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Costa Rica?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Herero",
+          "Seychellois Creole",
+          "Malagasy"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Jordan?",
+        "a": "Arabic",
+        "c": [
+          "Arabic",
+          "Seychellois Creole",
+          "Venda",
+          "Turkish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Germany?",
+        "a": "German",
+        "c": [
+          "German",
+          "Uzbek",
+          "Macedonian",
+          "Tajik"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Ecuador?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Tigrinya",
+          "Serbian",
+          "Herero"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in North Korea?",
+        "a": "Korean",
+        "c": [
+          "Korean",
+          "Arabic",
+          "Sotho",
+          "Finnish"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Iceland?",
+        "a": "Icelandic",
+        "c": [
+          "Icelandic",
+          "Kinyarwanda",
+          "Quechua",
+          "Serbian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Burkina Faso?",
+        "a": "French",
+        "c": [
+          "French",
+          "Azerbaijani",
+          "Seychellois Creole",
+          "Catalan"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in DR Congo?",
+        "a": "French",
+        "c": [
+          "French",
+          "Japanese",
+          "Fijian",
+          "Gilbertese"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Venezuela?",
+        "a": "Spanish",
+        "c": [
+          "Spanish",
+          "Belarusian",
+          "Tonga",
+          "Hiri Motu"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Brunei?",
+        "a": "Malay",
+        "c": [
+          "Malay",
+          "Lozi",
+          "Serbian",
+          "Venda"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Paraguay?",
+        "a": "Guaraní",
+        "c": [
+          "Guaraní",
+          "Norwegian Bokmål",
+          "Ndonga",
+          "Hungarian"
+        ],
+        "difficulty": "expert"
+      },
+      {
+        "q": "Which language is primarily spoken in Bulgaria?",
+        "a": "Bulgarian",
+        "c": [
+          "Bulgarian",
+          "Zulu",
+          "Khoekhoe",
+          "Armenian"
+        ],
+        "difficulty": "expert"
+      }
+    ]
+  },
+  "USA": {
+    "Capitals": [
+      {
+        "q": "What is the capital of Alabama?",
+        "a": "Montgomery",
+        "c": [
+          "Montgomery",
+          "Providence",
+          "Lansing",
+          "Albany"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Alaska?",
+        "a": "Juneau",
+        "c": [
+          "Juneau",
+          "Charleston",
+          "Salem",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Arizona?",
+        "a": "Phoenix",
+        "c": [
+          "Phoenix",
+          "Albany",
+          "Carson City",
+          "Trenton"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Arkansas?",
+        "a": "Little Rock",
+        "c": [
+          "Little Rock",
+          "Hartford",
+          "Oklahoma City",
+          "Lansing"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of California?",
+        "a": "Sacramento",
+        "c": [
+          "Sacramento",
+          "Helena",
+          "Annapolis",
+          "Topeka"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Colorado?",
+        "a": "Denver",
+        "c": [
+          "Denver",
+          "Austin",
+          "Bismarck",
+          "Dover"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Connecticut?",
+        "a": "Hartford",
+        "c": [
+          "Hartford",
+          "Raleigh",
+          "Harrisburg",
+          "Columbia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Delaware?",
+        "a": "Dover",
+        "c": [
+          "Dover",
+          "Bismarck",
+          "Little Rock",
+          "Springfield"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Florida?",
+        "a": "Tallahassee",
+        "c": [
+          "Tallahassee",
+          "Indianapolis",
+          "Jackson",
+          "Harrisburg"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Georgia?",
+        "a": "Atlanta",
+        "c": [
+          "Atlanta",
+          "Augusta",
+          "Lansing",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Hawaii?",
+        "a": "Honolulu",
+        "c": [
+          "Honolulu",
+          "Atlanta",
+          "Montpelier",
+          "Little Rock"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Idaho?",
+        "a": "Boise",
+        "c": [
+          "Boise",
+          "Columbia",
+          "Jefferson City",
+          "Montgomery"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Illinois?",
+        "a": "Springfield",
+        "c": [
+          "Springfield",
+          "Santa Fe",
+          "Indianapolis",
+          "Concord"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Indiana?",
+        "a": "Indianapolis",
+        "c": [
+          "Indianapolis",
+          "Montpelier",
+          "Hartford",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Iowa?",
+        "a": "Des Moines",
+        "c": [
+          "Des Moines",
+          "Bismarck",
+          "Olympia",
+          "Boston"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kansas?",
+        "a": "Topeka",
+        "c": [
+          "Topeka",
+          "Austin",
+          "Boston",
+          "Bismarck"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Kentucky?",
+        "a": "Frankfort",
+        "c": [
+          "Frankfort",
+          "Montgomery",
+          "Topeka",
+          "Lincoln"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Louisiana?",
+        "a": "Baton Rouge",
+        "c": [
+          "Baton Rouge",
+          "Des Moines",
+          "Cheyenne",
+          "Montgomery"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Maine?",
+        "a": "Augusta",
+        "c": [
+          "Augusta",
+          "Boise",
+          "Olympia",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Maryland?",
+        "a": "Annapolis",
+        "c": [
+          "Annapolis",
+          "Santa Fe",
+          "Phoenix",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Massachusetts?",
+        "a": "Boston",
+        "c": [
+          "Boston",
+          "Oklahoma City",
+          "Springfield",
+          "Jackson"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Michigan?",
+        "a": "Lansing",
+        "c": [
+          "Lansing",
+          "Helena",
+          "Hartford",
+          "Boston"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Minnesota?",
+        "a": "St. Paul",
+        "c": [
+          "St. Paul",
+          "Jefferson City",
+          "Tallahassee",
+          "Harrisburg"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Mississippi?",
+        "a": "Jackson",
+        "c": [
+          "Jackson",
+          "Charleston",
+          "Montpelier",
+          "Albany"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Missouri?",
+        "a": "Jefferson City",
+        "c": [
+          "Jefferson City",
+          "Hartford",
+          "Little Rock",
+          "Santa Fe"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Montana?",
+        "a": "Helena",
+        "c": [
+          "Helena",
+          "Concord",
+          "Harrisburg",
+          "Sacramento"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Nebraska?",
+        "a": "Lincoln",
+        "c": [
+          "Lincoln",
+          "Concord",
+          "Charleston",
+          "Salem"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Nevada?",
+        "a": "Carson City",
+        "c": [
+          "Carson City",
+          "Denver",
+          "Oklahoma City",
+          "Raleigh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of New Hampshire?",
+        "a": "Concord",
+        "c": [
+          "Concord",
+          "Carson City",
+          "Honolulu",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of New Jersey?",
+        "a": "Trenton",
+        "c": [
+          "Trenton",
+          "Charleston",
+          "Boston",
+          "Indianapolis"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of New Mexico?",
+        "a": "Santa Fe",
+        "c": [
+          "Santa Fe",
+          "Bismarck",
+          "Harrisburg",
+          "Lansing"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of New York?",
+        "a": "Albany",
+        "c": [
+          "Albany",
+          "Phoenix",
+          "Augusta",
+          "St. Paul"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of North Carolina?",
+        "a": "Raleigh",
+        "c": [
+          "Raleigh",
+          "Jackson",
+          "Baton Rouge",
+          "Indianapolis"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of North Dakota?",
+        "a": "Bismarck",
+        "c": [
+          "Bismarck",
+          "Concord",
+          "Jefferson City",
+          "Springfield"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Ohio?",
+        "a": "Columbus",
+        "c": [
+          "Columbus",
+          "Hartford",
+          "Springfield",
+          "Dover"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Oklahoma?",
+        "a": "Oklahoma City",
+        "c": [
+          "Oklahoma City",
+          "Carson City",
+          "Phoenix",
+          "Baton Rouge"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Oregon?",
+        "a": "Salem",
+        "c": [
+          "Salem",
+          "Montpelier",
+          "Olympia",
+          "Jackson"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Pennsylvania?",
+        "a": "Harrisburg",
+        "c": [
+          "Harrisburg",
+          "Nashville",
+          "Denver",
+          "Hartford"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Rhode Island?",
+        "a": "Providence",
+        "c": [
+          "Providence",
+          "Tallahassee",
+          "Lansing",
+          "Montpelier"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of South Carolina?",
+        "a": "Columbia",
+        "c": [
+          "Columbia",
+          "Baton Rouge",
+          "Oklahoma City",
+          "Phoenix"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of South Dakota?",
+        "a": "Pierre",
+        "c": [
+          "Pierre",
+          "Harrisburg",
+          "Salt Lake City",
+          "Helena"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Tennessee?",
+        "a": "Nashville",
+        "c": [
+          "Nashville",
+          "Olympia",
+          "Augusta",
+          "Salt Lake City"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Texas?",
+        "a": "Austin",
+        "c": [
+          "Austin",
+          "St. Paul",
+          "Oklahoma City",
+          "Augusta"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Utah?",
+        "a": "Salt Lake City",
+        "c": [
+          "Salt Lake City",
+          "Boston",
+          "Lincoln",
+          "Phoenix"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Vermont?",
+        "a": "Montpelier",
+        "c": [
+          "Montpelier",
+          "Phoenix",
+          "Olympia",
+          "Tallahassee"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Virginia?",
+        "a": "Richmond",
+        "c": [
+          "Richmond",
+          "Hartford",
+          "Nashville",
+          "Columbus"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Washington?",
+        "a": "Olympia",
+        "c": [
+          "Olympia",
+          "Des Moines",
+          "Helena",
+          "Boston"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of West Virginia?",
+        "a": "Charleston",
+        "c": [
+          "Charleston",
+          "Albany",
+          "Raleigh",
+          "Harrisburg"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Wisconsin?",
+        "a": "Madison",
+        "c": [
+          "Madison",
+          "Boston",
+          "Phoenix",
+          "Baton Rouge"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of Wyoming?",
+        "a": "Cheyenne",
+        "c": [
+          "Cheyenne",
+          "Annapolis",
+          "Concord",
+          "Albany"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Rivers": [
+      {
+        "q": "Which state is the mouth of the Mississippi River?",
+        "a": "Louisiana",
+        "c": [
+          "Louisiana",
+          "Illinois",
+          "Virginia",
+          "North Carolina"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is famous for the Colorado River passing through the Grand Canyon?",
+        "a": "Arizona",
+        "c": [
+          "Arizona",
+          "Missouri",
+          "Pennsylvania",
+          "Kentucky"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Hudson River flows primarily through which state?",
+        "a": "New York",
+        "c": [
+          "New York",
+          "Oklahoma",
+          "Missouri",
+          "Delaware"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Missouri River flows into the Mississippi in which state?",
+        "a": "Missouri",
+        "c": [
+          "Missouri",
+          "Illinois",
+          "Arizona",
+          "Idaho"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Rio Grande forms the southern border of which US state?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "Oklahoma",
+          "Washington",
+          "Maryland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Ohio River forms the northern border of which state before joining the Mississippi?",
+        "a": "Kentucky",
+        "c": [
+          "Kentucky",
+          "Oregon",
+          "Wyoming",
+          "Arkansas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Snake River runs through Hell's Canyon in which US state?",
+        "a": "Idaho",
+        "c": [
+          "Idaho",
+          "California",
+          "Vermont",
+          "New Mexico"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is heavily defined by the Yukon River?",
+        "a": "Alaska",
+        "c": [
+          "Alaska",
+          "Massachusetts",
+          "Colorado",
+          "Alabama"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Columbia River forms the border between Washington and which state?",
+        "a": "Oregon",
+        "c": [
+          "Oregon",
+          "New Hampshire",
+          "Florida",
+          "West Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Potomac River separates Washington D.C. from which state?",
+        "a": "Virginia",
+        "c": [
+          "Virginia",
+          "Nebraska",
+          "North Carolina",
+          "Washington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Delaware River famously borders Pennsylvania and which state?",
+        "a": "New Jersey",
+        "c": [
+          "New Jersey",
+          "Washington",
+          "New York",
+          "Maine"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Arkansas River flows through which state capital?",
+        "a": "Arkansas",
+        "c": [
+          "Arkansas",
+          "Maryland",
+          "Wyoming",
+          "Nevada"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Tennessee River curves heavily through which state beside its namesake?",
+        "a": "Alabama",
+        "c": [
+          "Alabama",
+          "New Hampshire",
+          "Oregon",
+          "Illinois"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Platte River is a major waterway in which Great Plains state?",
+        "a": "Nebraska",
+        "c": [
+          "Nebraska",
+          "South Carolina",
+          "Alaska",
+          "Idaho"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is bordered by the Connecticut River to the east?",
+        "a": "Vermont",
+        "c": [
+          "Vermont",
+          "Montana",
+          "North Carolina",
+          "North Dakota"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Mountains": [
+      {
+        "q": "The Rocky Mountains' highest peak, Mount Elbert, is in which state?",
+        "a": "Colorado",
+        "c": [
+          "Colorado",
+          "Iowa",
+          "Arizona",
+          "Rhode Island"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Appalachian Mountains end their southern journey in which state?",
+        "a": "Georgia",
+        "c": [
+          "Georgia",
+          "Rhode Island",
+          "Ohio",
+          "Delaware"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Sierra Nevada mountains run primarily through which state?",
+        "a": "California",
+        "c": [
+          "California",
+          "Utah",
+          "Oklahoma",
+          "Rhode Island"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Denali, the highest peak in North America, is in which state?",
+        "a": "Alaska",
+        "c": [
+          "Alaska",
+          "Iowa",
+          "Nevada",
+          "Texas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Great Smoky Mountains lie on the border of North Carolina and which state?",
+        "a": "Tennessee",
+        "c": [
+          "Tennessee",
+          "New Hampshire",
+          "Wyoming",
+          "Connecticut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The White Mountains, famous for Mount Washington, are in which state?",
+        "a": "New Hampshire",
+        "c": [
+          "New Hampshire",
+          "Tennessee",
+          "Iowa",
+          "New Jersey"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Green Mountains run heavily through which New England state?",
+        "a": "Vermont",
+        "c": [
+          "Vermont",
+          "Louisiana",
+          "Connecticut",
+          "New Jersey"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Cascade Range features Mount Rainier in which state?",
+        "a": "Washington",
+        "c": [
+          "Washington",
+          "Louisiana",
+          "Montana",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Ozark Mountains primarily stretch across Arkansas and which state?",
+        "a": "Missouri",
+        "c": [
+          "Missouri",
+          "Alaska",
+          "Georgia",
+          "New Mexico"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Adirondack Mountains are a massive dome in which state's upstate region?",
+        "a": "New York",
+        "c": [
+          "New York",
+          "Louisiana",
+          "Florida",
+          "Maryland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Uinta Mountains, known for running east to west, are in which state?",
+        "a": "Utah",
+        "c": [
+          "Utah",
+          "Massachusetts",
+          "Louisiana",
+          "Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Teton Range is a breathtaking mountain range in which state?",
+        "a": "Wyoming",
+        "c": [
+          "Wyoming",
+          "Delaware",
+          "Montana",
+          "Rhode Island"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Bitterroot Range forms the border between Idaho and which state?",
+        "a": "Montana",
+        "c": [
+          "Montana",
+          "Iowa",
+          "Kentucky",
+          "Maryland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Guadalupe Mountains feature the highest point of which state?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "Georgia",
+          "Alabama",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Black Hills, home to Mount Rushmore, are a small mountain range in which state?",
+        "a": "South Dakota",
+        "c": [
+          "South Dakota",
+          "Delaware",
+          "Nebraska",
+          "Hawaii"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Neighbors": [
+      {
+        "q": "Which of the following states borders Alabama?",
+        "a": "Florida",
+        "c": [
+          "Florida",
+          "Virginia",
+          "Minnesota",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Arizona?",
+        "a": "Utah",
+        "c": [
+          "Utah",
+          "New Hampshire",
+          "North Carolina",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Arkansas?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "South Carolina",
+          "Alabama",
+          "Montana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders California?",
+        "a": "Nevada",
+        "c": [
+          "Nevada",
+          "New York",
+          "Wisconsin",
+          "Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Colorado?",
+        "a": "Wyoming",
+        "c": [
+          "Wyoming",
+          "Colorado",
+          "Michigan",
+          "New Hampshire"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Connecticut?",
+        "a": "New York",
+        "c": [
+          "New York",
+          "Idaho",
+          "Texas",
+          "Tennessee"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Delaware?",
+        "a": "Maryland",
+        "c": [
+          "Maryland",
+          "Oklahoma",
+          "Minnesota",
+          "New York"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Florida?",
+        "a": "Georgia",
+        "c": [
+          "Georgia",
+          "Ohio",
+          "Washington",
+          "New York"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Georgia?",
+        "a": "South Carolina",
+        "c": [
+          "South Carolina",
+          "Virginia",
+          "South Dakota",
+          "Connecticut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Idaho?",
+        "a": "Montana",
+        "c": [
+          "Montana",
+          "New Hampshire",
+          "Texas",
+          "Connecticut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Illinois?",
+        "a": "Indiana",
+        "c": [
+          "Indiana",
+          "Minnesota",
+          "Ohio",
+          "Oklahoma"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Indiana?",
+        "a": "Ohio",
+        "c": [
+          "Ohio",
+          "New Hampshire",
+          "Pennsylvania",
+          "New Hampshire"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Iowa?",
+        "a": "Minnesota",
+        "c": [
+          "Minnesota",
+          "Tennessee",
+          "New York",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Kansas?",
+        "a": "Missouri",
+        "c": [
+          "Missouri",
+          "Montana",
+          "Texas",
+          "Arizona"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Kentucky?",
+        "a": "Tennessee",
+        "c": [
+          "Tennessee",
+          "South Carolina",
+          "Virginia",
+          "Pennsylvania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Louisiana?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "Maryland",
+          "Kentucky",
+          "Minnesota"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Maine?",
+        "a": "New Hampshire",
+        "c": [
+          "New Hampshire",
+          "Wisconsin",
+          "Virginia",
+          "Pennsylvania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Maryland?",
+        "a": "Virginia",
+        "c": [
+          "Virginia",
+          "Wyoming",
+          "Indiana",
+          "Montana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Massachusetts?",
+        "a": "Connecticut",
+        "c": [
+          "Connecticut",
+          "Michigan",
+          "Washington",
+          "Ohio"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Michigan?",
+        "a": "Indiana",
+        "c": [
+          "Indiana",
+          "California",
+          "Virginia",
+          "Connecticut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Minnesota?",
+        "a": "Wisconsin",
+        "c": [
+          "Wisconsin",
+          "Indiana",
+          "South Dakota",
+          "Utah"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Mississippi?",
+        "a": "Alabama",
+        "c": [
+          "Alabama",
+          "Missouri",
+          "North Dakota",
+          "Colorado"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Missouri?",
+        "a": "Kansas",
+        "c": [
+          "Kansas",
+          "North Carolina",
+          "Indiana",
+          "Wyoming"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Montana?",
+        "a": "Idaho",
+        "c": [
+          "Idaho",
+          "Connecticut",
+          "South Carolina",
+          "Kentucky"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Nebraska?",
+        "a": "South Dakota",
+        "c": [
+          "South Dakota",
+          "Virginia",
+          "Alabama",
+          "Washington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Nevada?",
+        "a": "California",
+        "c": [
+          "California",
+          "Florida",
+          "Tennessee",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders New Hampshire?",
+        "a": "Vermont",
+        "c": [
+          "Vermont",
+          "Nevada",
+          "Minnesota",
+          "New York"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders New Jersey?",
+        "a": "Pennsylvania",
+        "c": [
+          "Pennsylvania",
+          "Ohio",
+          "South Dakota",
+          "Georgia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders New Mexico?",
+        "a": "Arizona",
+        "c": [
+          "Arizona",
+          "Idaho",
+          "Georgia",
+          "Oklahoma"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders New York?",
+        "a": "Pennsylvania",
+        "c": [
+          "Pennsylvania",
+          "Wyoming",
+          "Virginia",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders North Carolina?",
+        "a": "Virginia",
+        "c": [
+          "Virginia",
+          "Maryland",
+          "Wyoming",
+          "South Carolina"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders North Dakota?",
+        "a": "South Dakota",
+        "c": [
+          "South Dakota",
+          "Ohio",
+          "Arizona",
+          "California"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Ohio?",
+        "a": "Michigan",
+        "c": [
+          "Michigan",
+          "Virginia",
+          "Maryland",
+          "California"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Oklahoma?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "Missouri",
+          "Georgia",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Oregon?",
+        "a": "Washington",
+        "c": [
+          "Washington",
+          "Georgia",
+          "Wyoming",
+          "North Carolina"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Pennsylvania?",
+        "a": "Ohio",
+        "c": [
+          "Ohio",
+          "Texas",
+          "Pennsylvania",
+          "New Hampshire"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Rhode Island?",
+        "a": "Connecticut",
+        "c": [
+          "Connecticut",
+          "North Carolina",
+          "Ohio",
+          "California"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders South Carolina?",
+        "a": "North Carolina",
+        "c": [
+          "North Carolina",
+          "Wisconsin",
+          "Virginia",
+          "Pennsylvania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders South Dakota?",
+        "a": "North Dakota",
+        "c": [
+          "North Dakota",
+          "Virginia",
+          "Indiana",
+          "Idaho"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Tennessee?",
+        "a": "Kentucky",
+        "c": [
+          "Kentucky",
+          "Arizona",
+          "Alabama",
+          "Florida"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Texas?",
+        "a": "Oklahoma",
+        "c": [
+          "Oklahoma",
+          "Florida",
+          "Wyoming",
+          "Wisconsin"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Utah?",
+        "a": "Colorado",
+        "c": [
+          "Colorado",
+          "Connecticut",
+          "South Carolina",
+          "Utah"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Vermont?",
+        "a": "New Hampshire",
+        "c": [
+          "New Hampshire",
+          "Kansas",
+          "Idaho",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Virginia?",
+        "a": "Maryland",
+        "c": [
+          "Maryland",
+          "Minnesota",
+          "Oklahoma",
+          "Wisconsin"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Washington?",
+        "a": "Oregon",
+        "c": [
+          "Oregon",
+          "Kentucky",
+          "Alabama",
+          "Texas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders West Virginia?",
+        "a": "Virginia",
+        "c": [
+          "Virginia",
+          "South Dakota",
+          "Vermont",
+          "New York"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Wisconsin?",
+        "a": "Minnesota",
+        "c": [
+          "Minnesota",
+          "Wyoming",
+          "Vermont",
+          "Utah"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Wyoming?",
+        "a": "Montana",
+        "c": [
+          "Montana",
+          "South Dakota",
+          "Virginia",
+          "Colorado"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Facts": [
+      {
+        "q": "Which state is known as 'The Heart of Dixie'?",
+        "a": "Alabama",
+        "c": [
+          "Alabama",
+          "South Dakota",
+          "Maine",
+          "Tennessee"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The The Last Frontier'?",
+        "a": "Alaska",
+        "c": [
+          "Alaska",
+          "Washington",
+          "Arizona",
+          "New York"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Grand Canyon State'?",
+        "a": "Arizona",
+        "c": [
+          "Arizona",
+          "Maryland",
+          "Mississippi",
+          "Nebraska"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Natural State'?",
+        "a": "Arkansas",
+        "c": [
+          "Arkansas",
+          "Texas",
+          "Iowa",
+          "Connecticut"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Golden State'?",
+        "a": "California",
+        "c": [
+          "California",
+          "Florida",
+          "Missouri",
+          "Ohio"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Centennial State'?",
+        "a": "Colorado",
+        "c": [
+          "Colorado",
+          "Utah",
+          "South Dakota",
+          "Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Constitution State'?",
+        "a": "Connecticut",
+        "c": [
+          "Connecticut",
+          "Hawaii",
+          "North Carolina",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The First State'?",
+        "a": "Delaware",
+        "c": [
+          "Delaware",
+          "Wisconsin",
+          "Maryland",
+          "Washington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Sunshine State'?",
+        "a": "Florida",
+        "c": [
+          "Florida",
+          "Vermont",
+          "Wisconsin",
+          "Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Peach State'?",
+        "a": "Georgia",
+        "c": [
+          "Georgia",
+          "Wyoming",
+          "Illinois",
+          "New Mexico"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Aloha State'?",
+        "a": "Hawaii",
+        "c": [
+          "Hawaii",
+          "Oregon",
+          "Minnesota",
+          "New Jersey"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Gem State'?",
+        "a": "Idaho",
+        "c": [
+          "Idaho",
+          "Texas",
+          "Mississippi",
+          "Oklahoma"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Prairie State'?",
+        "a": "Illinois",
+        "c": [
+          "Illinois",
+          "Michigan",
+          "Oklahoma",
+          "South Dakota"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Hoosier State'?",
+        "a": "Indiana",
+        "c": [
+          "Indiana",
+          "New Hampshire",
+          "Kentucky",
+          "Washington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Hawkeye State'?",
+        "a": "Iowa",
+        "c": [
+          "Iowa",
+          "Florida",
+          "Alabama",
+          "Missouri"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Sunflower State'?",
+        "a": "Kansas",
+        "c": [
+          "Kansas",
+          "Alabama",
+          "Texas",
+          "New Jersey"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Bluegrass State'?",
+        "a": "Kentucky",
+        "c": [
+          "Kentucky",
+          "Rhode Island",
+          "North Carolina",
+          "California"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Pelican State'?",
+        "a": "Louisiana",
+        "c": [
+          "Louisiana",
+          "Michigan",
+          "Tennessee",
+          "Alaska"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Pine Tree State'?",
+        "a": "Maine",
+        "c": [
+          "Maine",
+          "Hawaii",
+          "South Dakota",
+          "North Dakota"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Old Line State'?",
+        "a": "Maryland",
+        "c": [
+          "Maryland",
+          "Iowa",
+          "Oregon",
+          "Delaware"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Bay State'?",
+        "a": "Massachusetts",
+        "c": [
+          "Massachusetts",
+          "South Carolina",
+          "New Mexico",
+          "Wisconsin"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Wolverine State'?",
+        "a": "Michigan",
+        "c": [
+          "Michigan",
+          "Arizona",
+          "Alaska",
+          "Vermont"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The North Star State'?",
+        "a": "Minnesota",
+        "c": [
+          "Minnesota",
+          "South Carolina",
+          "Tennessee",
+          "Louisiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Magnolia State'?",
+        "a": "Mississippi",
+        "c": [
+          "Mississippi",
+          "South Dakota",
+          "California",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Show-Me State'?",
+        "a": "Missouri",
+        "c": [
+          "Missouri",
+          "Tennessee",
+          "Iowa",
+          "Kansas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Treasure State'?",
+        "a": "Montana",
+        "c": [
+          "Montana",
+          "Tennessee",
+          "Virginia",
+          "Massachusetts"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Cornhusker State'?",
+        "a": "Nebraska",
+        "c": [
+          "Nebraska",
+          "New York",
+          "Minnesota",
+          "Alaska"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Silver State'?",
+        "a": "Nevada",
+        "c": [
+          "Nevada",
+          "Mississippi",
+          "Utah",
+          "Indiana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Granite State'?",
+        "a": "New Hampshire",
+        "c": [
+          "New Hampshire",
+          "Montana",
+          "Idaho",
+          "Georgia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Garden State'?",
+        "a": "New Jersey",
+        "c": [
+          "New Jersey",
+          "Oklahoma",
+          "Minnesota",
+          "Florida"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Land of Enchantment'?",
+        "a": "New Mexico",
+        "c": [
+          "New Mexico",
+          "Minnesota",
+          "Hawaii",
+          "Delaware"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Empire State'?",
+        "a": "New York",
+        "c": [
+          "New York",
+          "Maine",
+          "South Dakota",
+          "Alaska"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Tar Heel State'?",
+        "a": "North Carolina",
+        "c": [
+          "North Carolina",
+          "Kansas",
+          "Massachusetts",
+          "Missouri"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Peace Garden State'?",
+        "a": "North Dakota",
+        "c": [
+          "North Dakota",
+          "Alabama",
+          "Utah",
+          "Idaho"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Buckeye State'?",
+        "a": "Ohio",
+        "c": [
+          "Ohio",
+          "Montana",
+          "Georgia",
+          "West Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Sooner State'?",
+        "a": "Oklahoma",
+        "c": [
+          "Oklahoma",
+          "Wyoming",
+          "North Carolina",
+          "Vermont"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Beaver State'?",
+        "a": "Oregon",
+        "c": [
+          "Oregon",
+          "Wisconsin",
+          "Minnesota",
+          "Arkansas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Keystone State'?",
+        "a": "Pennsylvania",
+        "c": [
+          "Pennsylvania",
+          "Maine",
+          "Wisconsin",
+          "Mississippi"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Ocean State'?",
+        "a": "Rhode Island",
+        "c": [
+          "Rhode Island",
+          "Pennsylvania",
+          "Delaware",
+          "Oregon"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Palmetto State'?",
+        "a": "South Carolina",
+        "c": [
+          "South Carolina",
+          "Oregon",
+          "Ohio",
+          "Pennsylvania"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Mount Rushmore State'?",
+        "a": "South Dakota",
+        "c": [
+          "South Dakota",
+          "South Carolina",
+          "Georgia",
+          "Florida"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Volunteer State'?",
+        "a": "Tennessee",
+        "c": [
+          "Tennessee",
+          "Texas",
+          "West Virginia",
+          "Georgia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Lone Star State'?",
+        "a": "Texas",
+        "c": [
+          "Texas",
+          "Vermont",
+          "Indiana",
+          "Washington"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Beehive State'?",
+        "a": "Utah",
+        "c": [
+          "Utah",
+          "Pennsylvania",
+          "Texas",
+          "Virginia"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Green Mountain State'?",
+        "a": "Vermont",
+        "c": [
+          "Vermont",
+          "Oregon",
+          "Minnesota",
+          "California"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Old Dominion'?",
+        "a": "Virginia",
+        "c": [
+          "Virginia",
+          "Nevada",
+          "South Dakota",
+          "Tennessee"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Evergreen State'?",
+        "a": "Washington",
+        "c": [
+          "Washington",
+          "Idaho",
+          "Indiana",
+          "Oklahoma"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Mountain State'?",
+        "a": "West Virginia",
+        "c": [
+          "West Virginia",
+          "Wyoming",
+          "Iowa",
+          "Hawaii"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Badger State'?",
+        "a": "Wisconsin",
+        "c": [
+          "Wisconsin",
+          "Hawaii",
+          "Michigan",
+          "Kansas"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state is known as 'The Equality State'?",
+        "a": "Wyoming",
+        "c": [
+          "Wyoming",
+          "Minnesota",
+          "Tennessee",
+          "Nebraska"
+        ],
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "India": {
+    "Capitals": [
+      {
+        "q": "What is the capital of the state of Andhra Pradesh?",
+        "a": "Amaravati",
+        "c": [
+          "Amaravati",
+          "Bengaluru",
+          "Ranchi",
+          "Gandhinagar"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Arunachal Pradesh?",
+        "a": "Itanagar",
+        "c": [
+          "Itanagar",
+          "Gandhinagar",
+          "Mumbai",
+          "Kohima"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Assam?",
+        "a": "Dispur",
+        "c": [
+          "Dispur",
+          "Panaji",
+          "Dehradun",
+          "Shimla"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Bihar?",
+        "a": "Patna",
+        "c": [
+          "Patna",
+          "Jaipur",
+          "Chennai",
+          "Bhopal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Chhattisgarh?",
+        "a": "Raipur",
+        "c": [
+          "Raipur",
+          "Patna",
+          "Imphal",
+          "Jaipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Goa?",
+        "a": "Panaji",
+        "c": [
+          "Panaji",
+          "Amaravati",
+          "Raipur",
+          "Gandhinagar"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Gujarat?",
+        "a": "Gandhinagar",
+        "c": [
+          "Gandhinagar",
+          "Kohima",
+          "Patna",
+          "Lucknow"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Haryana?",
+        "a": "Chandigarh",
+        "c": [
+          "Chandigarh",
+          "Gandhinagar",
+          "Amaravati",
+          "Chennai"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Himachal Pradesh?",
+        "a": "Shimla",
+        "c": [
+          "Shimla",
+          "Itanagar",
+          "Imphal",
+          "Panaji"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Jharkhand?",
+        "a": "Ranchi",
+        "c": [
+          "Ranchi",
+          "Raipur",
+          "Kolkata",
+          "Lucknow"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Karnataka?",
+        "a": "Bengaluru",
+        "c": [
+          "Bengaluru",
+          "Amaravati",
+          "Bhopal",
+          "Chennai"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Kerala?",
+        "a": "Thiruvananthapuram",
+        "c": [
+          "Thiruvananthapuram",
+          "Dehradun",
+          "Ranchi",
+          "Imphal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Madhya Pradesh?",
+        "a": "Bhopal",
+        "c": [
+          "Bhopal",
+          "Gandhinagar",
+          "Bhubaneswar",
+          "Mumbai"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Maharashtra?",
+        "a": "Mumbai",
+        "c": [
+          "Mumbai",
+          "Chandigarh",
+          "Kohima",
+          "Dehradun"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Manipur?",
+        "a": "Imphal",
+        "c": [
+          "Imphal",
+          "Kolkata",
+          "Kohima",
+          "Gandhinagar"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Meghalaya?",
+        "a": "Shillong",
+        "c": [
+          "Shillong",
+          "Panaji",
+          "Hyderabad",
+          "Aizawl"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Mizoram?",
+        "a": "Aizawl",
+        "c": [
+          "Aizawl",
+          "Amaravati",
+          "Jaipur",
+          "Kolkata"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Nagaland?",
+        "a": "Kohima",
+        "c": [
+          "Kohima",
+          "Gangtok",
+          "Ranchi",
+          "Patna"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Odisha?",
+        "a": "Bhubaneswar",
+        "c": [
+          "Bhubaneswar",
+          "Panaji",
+          "Hyderabad",
+          "Agartala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Punjab?",
+        "a": "Chandigarh",
+        "c": [
+          "Chandigarh",
+          "Shillong",
+          "Raipur",
+          "Kohima"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Rajasthan?",
+        "a": "Jaipur",
+        "c": [
+          "Jaipur",
+          "Agartala",
+          "Imphal",
+          "Chennai"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Sikkim?",
+        "a": "Gangtok",
+        "c": [
+          "Gangtok",
+          "Shimla",
+          "Mumbai",
+          "Chandigarh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Tamil Nadu?",
+        "a": "Chennai",
+        "c": [
+          "Chennai",
+          "Mumbai",
+          "Dispur",
+          "Jaipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Telangana?",
+        "a": "Hyderabad",
+        "c": [
+          "Hyderabad",
+          "Shillong",
+          "Dehradun",
+          "Chandigarh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Tripura?",
+        "a": "Agartala",
+        "c": [
+          "Agartala",
+          "Patna",
+          "Aizawl",
+          "Jaipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Uttar Pradesh?",
+        "a": "Lucknow",
+        "c": [
+          "Lucknow",
+          "Bhopal",
+          "Amaravati",
+          "Chennai"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of Uttarakhand?",
+        "a": "Dehradun",
+        "c": [
+          "Dehradun",
+          "Kolkata",
+          "Thiruvananthapuram",
+          "Aizawl"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "What is the capital of the state of West Bengal?",
+        "a": "Kolkata",
+        "c": [
+          "Kolkata",
+          "Agartala",
+          "Imphal",
+          "Panaji"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Rivers": [
+      {
+        "q": "The Ganges River empties into the sea primarily through which Indian state?",
+        "a": "West Bengal",
+        "c": [
+          "West Bengal",
+          "Mizoram",
+          "Uttar Pradesh",
+          "Jharkhand"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Godavari River, often called the South Ganges, has its massive delta in which state?",
+        "a": "Andhra Pradesh",
+        "c": [
+          "Andhra Pradesh",
+          "Manipur",
+          "Sikkim",
+          "Odisha"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Brahmaputra River enters India through which state?",
+        "a": "Arunachal Pradesh",
+        "c": [
+          "Arunachal Pradesh",
+          "Karnataka",
+          "Manipur",
+          "Punjab"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Narmada River originates in and flows largely through which state?",
+        "a": "Madhya Pradesh",
+        "c": [
+          "Madhya Pradesh",
+          "Andhra Pradesh",
+          "Gujarat",
+          "Assam"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Yamuna River flows past the Taj Mahal, located in which state?",
+        "a": "Uttar Pradesh",
+        "c": [
+          "Uttar Pradesh",
+          "Kerala",
+          "Maharashtra",
+          "Jharkhand"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Krishna River flows across the Deccan Plateau and ends in which state?",
+        "a": "Andhra Pradesh",
+        "c": [
+          "Andhra Pradesh",
+          "Rajasthan",
+          "Assam",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Kaveri (Cauvery) River is highly disputed between Karnataka and which state?",
+        "a": "Tamil Nadu",
+        "c": [
+          "Tamil Nadu",
+          "Gujarat",
+          "Kerala",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Mahanadi River is famous for the Hirakud Dam located in which state?",
+        "a": "Odisha",
+        "c": [
+          "Odisha",
+          "Gujarat",
+          "Andhra Pradesh",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Tapti River runs parallel to the Narmada and meets the sea in which state?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "Madhya Pradesh",
+          "Meghalaya",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Sabarmati River famously runs through the main city of which state?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "Jharkhand",
+          "Chhattisgarh",
+          "Assam"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Beas River is one of the five major rivers of which state?",
+        "a": "Punjab",
+        "c": [
+          "Punjab",
+          "Rajasthan",
+          "Tripura",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Hooghly River is a major distributary flowing through the capital of which state?",
+        "a": "West Bengal",
+        "c": [
+          "West Bengal",
+          "Tamil Nadu",
+          "Telangana",
+          "Uttar Pradesh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Jhelum River flows through the beautiful valleys of which region?",
+        "a": "Jammu & Kashmir",
+        "c": [
+          "Jammu & Kashmir",
+          "Assam",
+          "Goa",
+          "Chhattisgarh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Chambal River is famous for its badlands located heavily in which state?",
+        "a": "Madhya Pradesh",
+        "c": [
+          "Madhya Pradesh",
+          "Odisha",
+          "Maharashtra",
+          "Himachal Pradesh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Tungabhadra River is a major tributary in which southern state?",
+        "a": "Karnataka",
+        "c": [
+          "Karnataka",
+          "Kerala",
+          "Arunachal Pradesh",
+          "Chhattisgarh"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Mountains": [
+      {
+        "q": "The highest peak entirely within India, Nanda Devi, is in which state?",
+        "a": "Uttarakhand",
+        "c": [
+          "Uttarakhand",
+          "Arunachal Pradesh",
+          "Kerala",
+          "West Bengal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Aravalli Range, one of the oldest in the world, runs heavily through which state?",
+        "a": "Rajasthan",
+        "c": [
+          "Rajasthan",
+          "Jharkhand",
+          "Chhattisgarh",
+          "Meghalaya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Western Ghats originate near the border of Gujarat and which state?",
+        "a": "Maharashtra",
+        "c": [
+          "Maharashtra",
+          "Chhattisgarh",
+          "Jharkhand",
+          "Andhra Pradesh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Eastern Ghats run brokenly along the coastline, ending roughly in which state?",
+        "a": "Tamil Nadu",
+        "c": [
+          "Tamil Nadu",
+          "Himachal Pradesh",
+          "Maharashtra",
+          "Haryana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Nilgiri Hills serve as the junction for the Eastern and Western Ghats in which state?",
+        "a": "Tamil Nadu",
+        "c": [
+          "Tamil Nadu",
+          "Nagaland",
+          "Meghalaya",
+          "Telangana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Khasi and Garo Hills, incredibly rainy regions, are in which northeastern state?",
+        "a": "Meghalaya",
+        "c": [
+          "Meghalaya",
+          "Mizoram",
+          "Manipur",
+          "Nagaland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Vindhya Range geographically separates north and south India primarily in which state?",
+        "a": "Madhya Pradesh",
+        "c": [
+          "Madhya Pradesh",
+          "Jharkhand",
+          "Meghalaya",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Satpura Range runs parallel to the Vindhyas, ending in which state?",
+        "a": "Chhattisgarh",
+        "c": [
+          "Chhattisgarh",
+          "Madhya Pradesh",
+          "Sikkim",
+          "Mizoram"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Karakoram Range holds the mighty K2 on the border of which region?",
+        "a": "Ladakh",
+        "c": [
+          "Ladakh",
+          "Assam",
+          "West Bengal",
+          "Gujarat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Zanskar Range limits the monsoon rains from teaching which region?",
+        "a": "Ladakh",
+        "c": [
+          "Ladakh",
+          "Odisha",
+          "Bihar",
+          "Meghalaya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Anamudi, the highest peak in the Western Ghats, is located in which state?",
+        "a": "Kerala",
+        "c": [
+          "Kerala",
+          "Bihar",
+          "Gujarat",
+          "Maharashtra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Cardamom Hills, famous for spice plantations, are located in which coastal state?",
+        "a": "Kerala",
+        "c": [
+          "Kerala",
+          "Meghalaya",
+          "Gujarat",
+          "Andhra Pradesh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Patkai Range forms the eastern border of India with Myanmar in which state?",
+        "a": "Arunachal Pradesh",
+        "c": [
+          "Arunachal Pradesh",
+          "Rajasthan",
+          "Tripura",
+          "Karnataka"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Mount Khangchendzonga, the third highest mountain in the world, borders Nepal and which state?",
+        "a": "Sikkim",
+        "c": [
+          "Sikkim",
+          "Nagaland",
+          "Mizoram",
+          "Goa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "The Girnar Hills are a small but famous range in which western state?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "Odisha",
+          "Manipur",
+          "Telangana"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Neighbors": [
+      {
+        "q": "Which of the following states borders Andhra Pradesh?",
+        "a": "Telangana",
+        "c": [
+          "Telangana",
+          "Tamil Nadu",
+          "Odisha",
+          "Haryana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Arunachal Pradesh?",
+        "a": "Assam",
+        "c": [
+          "Assam",
+          "Maharashtra",
+          "Rajasthan",
+          "West Bengal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Assam?",
+        "a": "Meghalaya",
+        "c": [
+          "Meghalaya",
+          "Gujarat",
+          "West Bengal",
+          "West Bengal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Bihar?",
+        "a": "Uttar Pradesh",
+        "c": [
+          "Uttar Pradesh",
+          "Bihar",
+          "Maharashtra",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Chhattisgarh?",
+        "a": "Odisha",
+        "c": [
+          "Odisha",
+          "Uttar Pradesh",
+          "Maharashtra",
+          "Uttar Pradesh"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Goa?",
+        "a": "Maharashtra",
+        "c": [
+          "Maharashtra",
+          "Odisha",
+          "Kerala",
+          "Meghalaya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Gujarat?",
+        "a": "Rajasthan",
+        "c": [
+          "Rajasthan",
+          "Bihar",
+          "Maharashtra",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Haryana?",
+        "a": "Punjab",
+        "c": [
+          "Punjab",
+          "Haryana",
+          "Kerala",
+          "Assam"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Himachal Pradesh?",
+        "a": "Uttarakhand",
+        "c": [
+          "Uttarakhand",
+          "Bihar",
+          "Tamil Nadu",
+          "Maharashtra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Jharkhand?",
+        "a": "Bihar",
+        "c": [
+          "Bihar",
+          "Andhra Pradesh",
+          "Tamil Nadu",
+          "West Bengal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Karnataka?",
+        "a": "Maharashtra",
+        "c": [
+          "Maharashtra",
+          "Gujarat",
+          "Uttarakhand",
+          "Odisha"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Kerala?",
+        "a": "Tamil Nadu",
+        "c": [
+          "Tamil Nadu",
+          "Odisha",
+          "Odisha",
+          "Maharashtra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Madhya Pradesh?",
+        "a": "Uttar Pradesh",
+        "c": [
+          "Uttar Pradesh",
+          "Kerala",
+          "Manipur",
+          "Telangana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Maharashtra?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "Nagaland",
+          "Uttarakhand",
+          "Meghalaya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Manipur?",
+        "a": "Nagaland",
+        "c": [
+          "Nagaland",
+          "Assam",
+          "Telangana",
+          "Haryana"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Meghalaya?",
+        "a": "Assam",
+        "c": [
+          "Assam",
+          "Rajasthan",
+          "Meghalaya",
+          "Gujarat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Mizoram?",
+        "a": "Tripura",
+        "c": [
+          "Tripura",
+          "Punjab",
+          "Meghalaya",
+          "Odisha"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Nagaland?",
+        "a": "Manipur",
+        "c": [
+          "Manipur",
+          "Bihar",
+          "West Bengal",
+          "Meghalaya"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Odisha?",
+        "a": "West Bengal",
+        "c": [
+          "West Bengal",
+          "Assam",
+          "Assam",
+          "Nagaland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Punjab?",
+        "a": "Haryana",
+        "c": [
+          "Haryana",
+          "Odisha",
+          "Telangana",
+          "Gujarat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Rajasthan?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "Maharashtra",
+          "Uttar Pradesh",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Sikkim?",
+        "a": "West Bengal",
+        "c": [
+          "West Bengal",
+          "Assam",
+          "Bihar",
+          "Tamil Nadu"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Tamil Nadu?",
+        "a": "Kerala",
+        "c": [
+          "Kerala",
+          "Nagaland",
+          "Gujarat",
+          "Tripura"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Telangana?",
+        "a": "Andhra Pradesh",
+        "c": [
+          "Andhra Pradesh",
+          "Gujarat",
+          "Assam",
+          "Nagaland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Tripura?",
+        "a": "Assam",
+        "c": [
+          "Assam",
+          "Bihar",
+          "West Bengal",
+          "Gujarat"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Uttar Pradesh?",
+        "a": "Bihar",
+        "c": [
+          "Bihar",
+          "Nagaland",
+          "Tripura",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders Uttarakhand?",
+        "a": "Uttar Pradesh",
+        "c": [
+          "Uttar Pradesh",
+          "Rajasthan",
+          "Bihar",
+          "Nagaland"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which of the following states borders West Bengal?",
+        "a": "Odisha",
+        "c": [
+          "Odisha",
+          "Uttar Pradesh",
+          "Uttar Pradesh",
+          "Bihar"
+        ],
+        "difficulty": "intermediate"
+      }
+    ],
+    "Languages": [
+      {
+        "q": "Which state primary speaks Telugu?",
+        "a": "Andhra Pradesh",
+        "c": [
+          "Andhra Pradesh",
+          "Maharashtra",
+          "Sikkim",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Assamese?",
+        "a": "Assam",
+        "c": [
+          "Assam",
+          "Mizoram",
+          "Tamil Nadu",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Konkani?",
+        "a": "Goa",
+        "c": [
+          "Goa",
+          "Mizoram",
+          "Tamil Nadu",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Gujarati?",
+        "a": "Gujarat",
+        "c": [
+          "Gujarat",
+          "West Bengal",
+          "Maharashtra",
+          "Tamil Nadu"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Kannada?",
+        "a": "Karnataka",
+        "c": [
+          "Karnataka",
+          "Goa",
+          "Kerala",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Malayalam?",
+        "a": "Kerala",
+        "c": [
+          "Kerala",
+          "Andhra Pradesh",
+          "Sikkim",
+          "Karnataka"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Marathi?",
+        "a": "Maharashtra",
+        "c": [
+          "Maharashtra",
+          "Telangana",
+          "Kerala",
+          "West Bengal"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Meitei?",
+        "a": "Manipur",
+        "c": [
+          "Manipur",
+          "West Bengal",
+          "Mizoram",
+          "Karnataka"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Mizo?",
+        "a": "Mizoram",
+        "c": [
+          "Mizoram",
+          "Karnataka",
+          "Tripura",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Odia?",
+        "a": "Odisha",
+        "c": [
+          "Odisha",
+          "Assam",
+          "Gujarat",
+          "Goa"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Punjabi?",
+        "a": "Punjab",
+        "c": [
+          "Punjab",
+          "Manipur",
+          "West Bengal",
+          "Maharashtra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Nepali?",
+        "a": "Sikkim",
+        "c": [
+          "Sikkim",
+          "Tamil Nadu",
+          "Mizoram",
+          "Kerala"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Tamil?",
+        "a": "Tamil Nadu",
+        "c": [
+          "Tamil Nadu",
+          "Manipur",
+          "Telangana",
+          "Sikkim"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Telugu?",
+        "a": "Telangana",
+        "c": [
+          "Telangana",
+          "West Bengal",
+          "Tamil Nadu",
+          "Maharashtra"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Bengali?",
+        "a": "Tripura",
+        "c": [
+          "Tripura",
+          "Telangana",
+          "Sikkim",
+          "Manipur"
+        ],
+        "difficulty": "intermediate"
+      },
+      {
+        "q": "Which state primary speaks Bengali?",
+        "a": "West Bengal",
+        "c": [
+          "West Bengal",
+          "Telangana",
+          "Punjab",
+          "Assam"
+        ],
+        "difficulty": "intermediate"
+      }
+    ]
+  }
+}

@@ -651,9 +651,34 @@
         document.getElementById('lobby').style.display = 'block';
     }
 
-    function showAbout() {
-        window.location.href = 'about.md';
-    }
+    window.showAbout = async function() {
+        try {
+            const res = await fetch('about.md');
+            if(!res.ok) throw new Error("No about section found.");
+            const mdText = await res.text();
+            
+            let modal = document.createElement('div');
+            modal.style.position = 'fixed'; modal.style.top = '0'; modal.style.left = '0'; modal.style.width = '100vw'; modal.style.height = '100vh'; modal.style.backgroundColor = 'rgba(15, 23, 42, 0.9)'; modal.style.zIndex = '9999'; modal.style.display = 'flex'; modal.style.justifyContent = 'center'; modal.style.alignItems = 'center'; modal.style.padding = '20px';
+            
+            let content = document.createElement('div');
+            content.style.backgroundColor = '#1e293b'; content.style.borderRadius = '16px'; content.style.padding = '40px'; content.style.maxWidth = '800px'; content.style.maxHeight = '90vh'; content.style.overflowY = 'auto'; content.style.color = 'white'; content.style.border = '2px solid #334155'; content.style.lineHeight = '1.6'; content.style.boxShadow = '0 25px 50px -12px rgba(0, 0, 0, 0.5)';
+            
+            let parsedHtml = mdText
+                .replace(/^### (.*$)/gim, '<h3 style="color:#38bdf8; margin-top:25px; margin-bottom:10px;">$1</h3>')
+                .replace(/^## (.*$)/gim, '<h2 style="color:#e2e8f0; border-bottom: 1px solid #334155; padding-bottom: 5px;">$1</h2>')
+                .replace(/^# (.*$)/gim, '<h1 style="color:#fcd34d; text-align:center; margin-bottom: 30px;">$1</h1>')
+                .replace(/^\* \*\*(.*?)\*\*:(.*$)/gim, '<li style="margin-bottom:10px;"><strong>$1</strong>:$2</li>')
+                .replace(/\*\*(.*?)\*\*/gim, '<strong style="color:#f8fafc;">$1</strong>')
+                .replace(/\[(.*?)\]\((.*?)\)/gim, '<a href="$2" target="_blank" style="color:#38bdf8;">$1</a>')
+                .replace(/\n\n/g, '<br><br>');
+                
+            content.innerHTML = `<button onclick="this.parentElement.parentElement.remove()" style="float:right; background:#ef4444; color:white; border:none; border-radius:8px; padding: 10px 15px; font-weight:bold; cursor:pointer; font-size: 1rem; transition: background 0.2s;" onmouseover="this.style.background='#b91c1c'" onmouseout="this.style.background='#ef4444'">Close</button>` + parsedHtml;
+            modal.appendChild(content);
+            document.body.appendChild(modal);
+        } catch(e) {
+            alert("This Verse doesn't have an About file yet!");
+        }
+    };
 
     function saveHighScoreAndEnd() {
         if(totalQuestionsSeen > 0) {

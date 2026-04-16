@@ -57,5 +57,40 @@
             <p class="desc">Uncover the deep mysteries of human history.</p>
         </a>
     </div>
+
+    <!-- Unified Footer injected globally -->
+    <footer style="margin-top: 50px; text-align: center; color: #64748b; font-size: 0.85rem; padding: 20px; border-top: 1px solid rgba(255,255,255,0.1); width: 100%; max-width: 800px; margin-inline: auto;">
+        <strong>Disclaimer:</strong> This suite is a free educational tool relying on public internet databases for some elements. Please supervise sensibly and enjoy the learning journey.
+        <br><br>
+        <a onclick="showGlobalAbout()" style="color: #38bdf8; text-decoration: underline; font-weight: 500; font-size: 0.95rem; cursor: pointer;">To know more about this suite, click here.</a>
+    </footer>
+
+    <script>
+        async function showGlobalAbout() {
+            try {
+                const res = await fetch('Fun/about.md');
+                const mdText = await res.text();
+                
+                let modal = document.createElement('div');
+                modal.style.position = 'fixed'; modal.style.top = '0'; modal.style.left = '0'; modal.style.width = '100vw'; modal.style.height = '100vh'; modal.style.backgroundColor = 'rgba(15, 23, 42, 0.9)'; modal.style.zIndex = '9999'; modal.style.display = 'flex'; modal.style.justifyContent = 'center'; modal.style.alignItems = 'center'; modal.style.padding = '20px';
+                
+                let content = document.createElement('div');
+                content.style.backgroundColor = '#1e293b'; content.style.borderRadius = '16px'; content.style.padding = '40px'; content.style.maxWidth = '800px'; content.style.maxHeight = '90vh'; content.style.overflowY = 'auto'; content.style.color = 'white'; content.style.border = '2px solid #334155'; content.style.lineHeight = '1.6'; content.style.boxShadow = '0 25px 50px -12px rgba(0, 0, 0, 0.5)'; content.style.textAlign = 'left';
+                
+                let parsedHtml = mdText
+                    .replace(/^### (.*$)/gim, '<h3 style="color:#38bdf8; margin-top:25px; margin-bottom:10px;">$1</h3>')
+                    .replace(/^## (.*$)/gim, '<h2 style="color:#e2e8f0; border-bottom: 1px solid #334155; padding-bottom: 5px;">$1</h2>')
+                    .replace(/^# (.*$)/gim, '<h1 style="color:#fcd34d; text-align:center; margin-bottom: 30px;">$1</h1>')
+                    .replace(/^\* \*\*(.*?)\*\*:(.*$)/gim, '<li style="margin-bottom:10px;"><strong>$1</strong>:$2</li>')
+                    .replace(/\*\*(.*?)\*\*/gim, '<strong style="color:#f8fafc;">$1</strong>')
+                    .replace(/\[(.*?)\]\((.*?)\)/gim, '<a href="$2" target="_blank" style="color:#38bdf8;">$1</a>')
+                    .replace(/\n\n/g, '<br><br>');
+                    
+                content.innerHTML = `<button onclick="this.parentElement.parentElement.remove()" style="float:right; background:#ef4444; color:white; border:none; border-radius:8px; padding: 10px 15px; font-weight:bold; cursor:pointer; font-size: 1rem; transition: background 0.2s;">Close</button>` + parsedHtml;
+                modal.appendChild(content);
+                document.body.appendChild(modal);
+            } catch(e) { }
+        }
+    </script>
 </body>
 </html>

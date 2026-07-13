@@ -331,10 +331,10 @@
             if(activeDeck.length < 3) return abortFetch("Not enough valid visual challenges available. Check your internet connection.");
             startRound(false);
         } else if (VERSE_CONFIG.name.includes("Geo")) {
-            // Priority 2: Legacy fallback to GeoVerse live RESTCountries
+            // Priority 2: Legacy fallback to GeoVerse live RESTCountries (migrated to keyless countries.dev alternative)
             prepareGameScreen("Downloading global flags database...");
             try {
-                const res = await fetch(`https://restcountries.com/v3.1/all?fields=name,flags,population`);
+                const res = await fetch(`https://countries.dev/countries?fields=name,flags,population`);
                 let countries = await res.json();
                 countries.sort((a,b) => b.population - a.population);
                 
@@ -342,6 +342,8 @@
                 if(diff === 'novice') pool = countries.slice(0, 60); 
                 else if(diff === 'intermediate') pool = countries.slice(60, 160); 
                 else pool = countries.slice(140); 
+                
+                const getCountryName = (c) => (c.name && typeof c.name === 'object') ? c.name.common : c.name;
                 
                 activeDeck = [];
                 for (let i = 0; i < 5; i++) {
@@ -351,13 +353,14 @@
                     activeDeck.push({
                         q: `<div style="font-size:1.2rem; margin-bottom:10px;">Which country does this flag belong to?</div>
                             <img src="${target.flags.png}" class="flag-img" alt="Mystery Flag">`,
-                        a: target.name.common,
-                        c: options.map(opt => opt.name.common),
+                        a: getCountryName(target),
+                        c: options.map(getCountryName),
                         isVisual: true
                     });
                 }
                 startRound(false);
             } catch(e) {
+                console.error("Flag fetch error:", e);
                 abortFetch("Failed to fetch flag images. Check internet.");
             }
         } else {
